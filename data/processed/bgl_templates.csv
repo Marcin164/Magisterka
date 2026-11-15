@@ -1,0 +1,1124 @@
+EventId,Template,Occurrences
+3,generating core.<NUM>,1706751
+409,iar <*> dear <*>,442966
+11,<NUM> double-hummer alignment exceptions,295764
+219,<NUM> floating point alignment exceptions,267725
+6,"CE sym <NUM>, at <HEX>, mask <HEX>",201206
+18,data TLB error interrupt,152734
+938,<NUM> microseconds spent in the rbs signal handler during <NUM> calls. <NUM> microseconds was the maximum time for a single instance of a correctable ddr.,135092
+939,"<NUM> total interrupts. <NUM> critical input interrupts. <NUM> microseconds total spent on critical input interrupts, <NUM> microseconds max time in a critical input interrupt.",135092
+1,instruction cache parity error corrected,105924
+372,idoproxydb hit ASSERT condition: ASSERT <*> Source <*> Source line=<NUM> Function=int <*> <*>,84250
+156,data storage interrupt,63493
+400,ciod: generated <NUM> core files for program <*>,62484
+159,program interrupt: <*> <*>,57874
+19,instruction address: <HEX>,51227
+10,"ciod: Error loading <*> invalid or missing program image, No such file or directory",46416
+16,ciod: LOGIN <*> failed: No such file or directory,43647
+399,"ciod: Error loading <*> invalid or missing program image, Permission denied",43040
+735,"ciod: Received signal <NUM>, code=<NUM>, errno=<NUM>, address=<HEX>",39457
+4,"<NUM> ddr errors(s) detected and corrected on rank <NUM>, symbol <NUM>, bit <NUM>",33939
+739,"ciod: Error reading message prefix on CioStream socket to <IP>:<NUM>, <*> <*> <*> <*>",28802
+7,total of <NUM> ddr error(s) detected and corrected,28485
+412,Lustre mount FAILED : <*> : point /p/gb1,26426
+320,ciod: Error reading message prefix after <*> on CioStream socket to <IP>:<NUM>: <*> <*> <*> <*>,23219
+950,"Kernel detected <NUM> integer alignment exceptions (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX>",22175
+291,"ciod: Error loading <*> invalid or missing program image, <*> <*> <*>",22040
+128,Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*> found <*>,21356
+162,data store interrupt caused by <*>,19646
+401,rts: kernel terminated for reason <NUM>,18587
+158,machine check: i-fetch......................<NUM>,18017
+157,exception syndrome register: <HEX>,18013
+125,Node card is not fully functional,17364
+126,Can not get assembly information for node card,17305
+127,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> OK. MPGOOD ERROR LATCH IS ACTIVE. The <NUM>.<NUM> volt rail is OK. The <NUM>.<NUM> volt rail is OK.,16897
+57,data address: <HEX>,14499
+789,MACHINE CHECK <*> <*> <*> <*> iar <HEX> lr <HEX>),14482
+547,data cache <*> parity error detected. attempting to correct,14006
+35,floating pt ex mode <NUM> enable......<NUM>,13044
+180,Ido chip status changed: <ID> ip=<IP> v=<NUM> t=<NUM> status=M <*> <*> <NUM> <NUM>:<NUM>:<NUM> <*> <NUM>,11904
+56,<NUM> torus receiver <*> input pipe error(s) (dcr <HEX>) detected and corrected,10487
+683,"<NUM> ddr error(s) detected and corrected on rank <NUM>, symbol <NUM> over <NUM> seconds",10436
+684,total of <NUM> ddr error(s) detected and corrected over <NUM> seconds,10415
+160,floating point operation....................<NUM>,9824
+161,store operation.............................<NUM>,9824
+29,machine state register: <HEX>,8454
+163,auxiliary processor.........................<NUM>,8419
+164,byte ordering exception.....................<NUM>,8102
+165,program interrupt: fp cr update.............<NUM>,8102
+166,program interrupt: fp cr field .............<NUM>,8102
+12,<NUM> tree receiver <NUM> in re-synch state event(s) (dcr <HEX>) detected,7847
+177,suppressing further interrupts of same type,7694
+213,critical input interrupt (unit=<HEX> bit=<HEX>): warning for <*> <*> wire,7682
+20,machine check <*>,6755
+30,wait state enable.................<NUM>,6745
+31,critical input interrupt enable...<NUM>,6559
+32,external input interrupt enable...<NUM>,6556
+33,"problem state (<NUM>=sup,<NUM>=usr).......<NUM>",6546
+34,floating point <*> <*>,6544
+36,debug wait enable.................<NUM>,6524
+37,debug interrupt enable............<NUM>,6521
+38,instruction address space.........<NUM>,6506
+39,data address space................<NUM>,6503
+41,disable store gathering..................<NUM>,6495
+69,ciod: pollControlDescriptors: Detected the debugger died.,6443
+40,core configuration register: <HEX>,6431
+598,"Error receiving packet on tree network, <*> <*> <NUM> <*> <*> <*> <NUM> <*> <*> <*> <NUM>) <*> PSR1=<NUM> PRXF=<NUM> PIXF=<NUM>",6145
+17,ciod: failed to read message prefix on control stream (CioStream socket to <IP>:<NUM>,5983
+364,Found invalid node ecid in processor card slot <*> ecid <NUM>,5558
+203,ciod: Error creating node map from file <*> <*> <*> <*>,5464
+371,Lustre mount FAILED : <*> : block_id : location,5105
+5,<NUM> <*> <*> error(s) (dcr <HEX>) detected and corrected,5040
+44,guaranteed <*> cache block <*>,4779
+46,icache prefetch <*>,4777
+318,Ido packet timeout,4276
+48,<NUM>:<NUM> <*> <*> <NUM>:<NUM>,4225
+218,ciod: <*> <*> <NUM> <*> <*> <*> <*> at line <NUM> of node map file <*>,4024
+55,rts panic! - stopping execution,3983
+216,program interrupt,3667
+680,"critical input interrupt (unit=<HEX> bit=<HEX>): warning for <*> <*> wire, suppressing further interrupts of same type",3546
+682,<NUM> torus receiver <*> input pipe error(s) (dcr <HEX>) detected and corrected over <NUM> seconds,3512
+275,New ido chip inserted into the database: <ID> ip=<IP> v=<NUM> t=<NUM>,3455
+276,"rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, type=<NUM>, cpu=<NUM>, index=<NUM>, total=<NUM>",3334
+642,L1 DCACHE summary averages: #ofDirtyLines: <NUM> out of <NUM> #ofDirtyDblWord: <NUM> out of <NUM>,3149
+681,<NUM> tree receiver <NUM> in re-synch state event(s) (dcr <HEX>) detected over <NUM> seconds,3148
+410,"NFS Mount failed on <*> slept <NUM> seconds, retrying (<NUM>)",2670
+49,<*> <NUM>:<NUM> <*> <NUM>:<NUM>,2661
+71,ciod: cpu <NUM> at treeaddr <NUM> sent unrecognized message <HEX>,2569
+42,disable apu instruction broadcast........<NUM>,2396
+43,disable trace broadcast..................<NUM>,2393
+45,force load/store alignment...............<NUM>,2389
+282,ciod: Error creating node map from file <*> <*> <*>,2328
+47,general purpose registers:,2318
+53,special purpose registers:,2316
+122,"PrepareForService shutting down <*> <*> mLp(<ID>), mIp(<IP>), mType(<NUM>)) as part of Service Action <NUM>",2316
+54,<*> cr:<NUM> xer:<NUM> <*>,2290
+68,ciod: Message code <NUM> is not <NUM> or <NUM>,2278
+66,rts internal error,2187
+132,<*> <*> <NUM>:<NUM> <NUM>:<NUM>,2090
+167,<NUM>:000008ce <NUM>:<NUM> <NUM>:1eeeeeee <NUM>:1feaa770,2048
+168,<NUM>:<NUM> <NUM>:4e800020 <*> <*>,2048
+169,<NUM>:1feaa7b0 <NUM>:<NUM> <NUM>:000008ce <NUM>:1feaa790,2048
+267,ciod: Missing or invalid fields on line <NUM> of node map file <*>,2048
+61,<NUM>:<NUM> <NUM>:1eeeeeee <*> <*>,1995
+790,"ciod: Error reading message prefix on CioStream socket to <IP>:<NUM>, Connection timed out",1991
+244,ciod: Error opening node map file <*> No such file or directory,1936
+685,<NUM> <*> <*> error(s) (dcr <HEX>) detected and corrected over <NUM> seconds,1515
+212,"ciod: Error loading <*> program image too big, <NUM> > <NUM>",1512
+374,Microloader Assertion,1504
+253,"rts: kernel terminated for reason <*> bad message header: <*> <*> <*> type=<NUM>, cpu=<NUM>, index=<NUM>, <*>",1389
+175,external input interrupt (unit=<HEX> bit=<HEX>): <*> <*> <*> <*> <*> <*> <*>,1323
+8,ddr: activating redundant bit steering: rank=<NUM> symbol=<NUM>,1314
+75,ciod: LOGIN <*> failed: <*> <*>,1288
+403,rts: bad message header: <*> <*> <NUM> <*> <*> <*> <NUM> <*> <*> <*> <*> <*> PSR1=<NUM> <*> PIXF=<NUM>,1260
+141,<NUM> torus <*> <*> <*> error(s) (dcr <HEX>) detected and corrected,1217
+738,<NUM> torus <*> <*> <*> error(s) (dcr <HEX>) detected and corrected over <NUM> seconds,1049
+768,"ciod: Error loading -mode VN: invalid or missing program image, No such file or directory",1024
+1012,ciod: Error loading /p/gb1/light3/sppm_chkpt/sppm: not a CNK program image,1024
+644,Temperature Over Limit on link card,972
+2,MidplaneSwitchController performing bit sparing on <*> bit <NUM>,964
+355,"Node card VPD check: missing <*> node, VPD ecid <*> in processor card slot <*>",887
+279,<NUM>,856
+734,<*> ffffffff ffffffff ffffffff,835
+370,Error: unable to mount filesystem,720
+736,"PrepareForService shutting down <*> <*> <*> mLp(<ID>), mIp(<IP>), mType(<NUM>)) as part of Service Action <NUM>",715
+402,rts: bad message header: cpu <NUM> invalid <*> <*> <*> <*> PSR0=<NUM> PSR1=<NUM> <*> PIXF=<NUM>,619
+24,data <*> plb <*>,593
+27,d-cache <*> parity <*>,588
+411,CHECK_INITIAL_GLOBAL_INTERRUPT_VALUES,544
+123,EndServiceAction is restarting the <*> in midplane <*> as part of Service Action <NUM>,537
+369,Missing reverse cable: Cable <*> <NUM> <*> <*> --> <*> <NUM> <*> <*> is present BUT the reverse cable <*> <NUM> <*> <*> --> <*> <NUM> <*> <*> is missing,522
+281,ciod: Error creating node map from file <*> <*> <*> <*> <*>,520
+197,"While initializing <*> card iDo machine with LP of <ID> caught java.io.IOException: Could not contact iDo with LP=<ID> and IP=/<IP> because java.lang.RuntimeException: Communication error: (DirectIDo for Uninitialized DirectIDo for <ID>@/<IP>:<NUM> is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <NUM>, Reply Sequence Number = <NUM>, timedOut = true, retries = <NUM>, timeout = <NUM>, Expected Op Command = <NUM>, Actual Op Reply = <NUM>, Expected Sync Command = <NUM>, Actual Sync Reply = <NUM>)",518
+599,ddr: activating redundant bit steering for next allocation: rank=<NUM> symbol=<NUM>,492
+714,invalid <*>,408
+70,"ciod: for node <NUM>, read continuation request but ioState is <NUM>",395
+645,Link PGOOD error latched on link card,349
+202,ciod: Unexpected eof at line <NUM> of node map file <*>,328
+248,LinkCard power module U58 is not accessible,319
+214,job <NUM> timed out. Block freed.,306
+948,ddr: Suppressing further CE interrupts,302
+23,instruction plb error.............<NUM>,298
+25,tlb error.........................<NUM>,296
+26,i-cache parity error..............<NUM>,296
+28,imprecise machine check...........<NUM>,289
+89,capture first <*> <*> error address..<NUM>,283
+792,<*> <*> <NUM> <NUM>,273
+246,PrepareForService is being done on this Midplane <*> <*> <*> by <*>,249
+250,LinkCard is not fully functional,248
+21,machine check status register: <HEX>,246
+22,summary...........................<NUM>,244
+404,rts: bad message header: index <NUM> greater than total <NUM> (softheader=<NUM> <*> <NUM> <NUM>) <*> PSR1=<NUM> <*> PIXF=<NUM>,238
+124,EndServiceAction <NUM> performed upon <*> by <*>,233
+368,Bad cable going into LinkCard <*> Jtag (<NUM>) Port <*> - <NUM> bad wires,232
+225,NodeCard power module <*> is not accessible,230
+538,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. The <NUM>.<NUM> volt rail is OK. The <NUM>.<NUM> volt rail is OK.,227
+709,invalid operation exception <*>,204
+732,round toward <*>,204
+361,"While initializing service card iDo with LP of <ID> caught java.io.IOException: Could not contact iDo with LP=<ID> and IP=/<IP> because java.lang.RuntimeException: Communication error: (DirectIDo for Uninitialized DirectIDo for <ID>@/<IP>:<NUM> is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <NUM>, Reply Sequence Number = <NUM>, timedOut = true, retries = <NUM>, timeout = <NUM>, Expected Op Command = <NUM>, Actual Op Reply = <NUM>, Expected Sync Command = <NUM>, Actual Sync Reply = <NUM>)",197
+393,"ddr: Unable to steer rank=<NUM>, symbol=<NUM> - rank is already steering symbol <NUM>. Due to multiple symbols being over the correctable error threshold, consider replacing the card",197
+51,<NUM>:<NUM> <NUM>:<NUM> <*> <*>,195
+78,start <*>,192
+268,Power deactivated: <LOC>,192
+754,monitor caught java.lang.IllegalStateException: while executing <*> Operation caught java.net.SocketException: Broken pipe and is stopping,190
+103,memory manager <*> <*>,188
+104,memory manager <*> <*> <*>,188
+254,"ciod: In packet from node <NUM>.<NUM> (<LOC>), message code <NUM> is not <NUM> or <NUM> <*> <*> <NUM> <NUM>)",176
+365,"Node card status: ALERT <NUM>, ALERT <NUM>, ALERT <NUM>, ALERT <NUM> is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The <NUM>.<NUM> volt rail is OK. The <NUM>.<NUM> volt rail is OK.",171
+384,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: A <*> <*> <*> <*> <*> <*> <*>,171
+232,MailboxMonitor::serviceMailboxes() lib_ido_error: <NUM> socket closed,168
+389,rts tree/torus link training failed: wanted: <*> C X+ X- Y+ Y- Z+ Z- got: <*> C <*> <*> <*> <*> <*>,167
+367,"Problem communicating with service card, ido chip: <ID>. java.io.IOException: Could not find EthernetSwitch on port:address <NUM>:<NUM>",166
+381,MidplaneSwitchController::receiveTrain() iap failed: <*> <*> ec000000,166
+832,<*> ffffffff <NUM> <*>,147
+85,prefetch depth for <*> <*>,144
+77,L3 <*> <*> register: <*>,143
+92,uncorrectable error detected in <*> <*>,141
+95,parity error in <*> <*>,141
+96,parity error in read queue <*>,141
+100,DDR <*> <*> <*> <HEX> <HEX>,141
+119,<HEX> <HEX>,141
+715,fraction <*>,136
+717,minus <*>,136
+720,plus <*>,136
+58,<NUM>:<NUM> <*> <NUM>:1eeeeeee <*>,134
+211,"PrepareForService is being done on this part <*> <*> mLp(<ID>), mIp(<IP>), mType(<NUM>)) by <*>",131
+278,max=<NUM>,130
+286,DCR <HEX> : <HEX>,130
+14,ciodb has been restarted.,129
+223,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> OK. THE <NUM>.<NUM> VOLT RAIL IS NOT OK.,119
+60,<*> <NUM>:<NUM> <NUM>:<NUM> <*>,115
+13,idoproxydb has been started: $Name: <*> $ Input parameters: -enableflush -loguserinfo db.properties BlueGene1,114
+62,<NUM>:<NUM> <*> <NUM>:<NUM> <*>,105
+283,"<NUM>, max=<NUM>",103
+245,shutdown complete,99
+91,correctable error detected in directory <NUM>......<NUM>,94
+93,correctable error detected in EDRAM bank <NUM>.....<NUM>,94
+94,uncorrectable error detected in EDRAM bank <NUM>...<NUM>,94
+97,number of correctable errors detected in L3 <*>,94
+98,interrupt threshold...<NUM>,94
+105,memory manager <*>,94
+737,Power Good signal deactivated: <*> A service action may be required.,94
+59,<NUM>:0000000e <NUM>:000865b0 <*> <*>,90
+63,<NUM>:<NUM> <*> <NUM>:000865b0 <NUM>:00089ae0,88
+65,<NUM>:<NUM> <*> <*> <NUM>:000865b0,87
+385,rts tree/torus link training failed: wanted: <*> C X+ X- Y+ Y- Z+ Z- got: <*> C <*> <*> <*> <*>,82
+767,Hardware monitor caught java.net.SocketException: Broken pipe and is stopping,77
+406,mmcs_db_server has been started: ./mmcs_db_server --useDatabase BGL --dbproperties <*> --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all --shutdown-timeout <NUM>,72
+153,Starting SystemController,71
+155,Running as background command,70
+690,Machine State Register: <HEX>,69
+691,Core Configuration Register <NUM>: <HEX>,69
+693,General Purpose Registers:,69
+694,r00=<HEX> r01=<HEX> r02=<HEX> r03=<HEX>,69
+695,r04=<HEX> r05=<HEX> r06=<HEX> r07=<HEX>,69
+696,r08=<HEX> r09=<HEX> r10=<HEX> r11=<HEX>,69
+697,r12=<HEX> r13=<HEX> r14=<HEX> r15=<HEX>,68
+698,r16=<HEX> r17=<HEX> r18=<HEX> r19=<HEX>,68
+699,r20=<HEX> r21=<HEX> r22=<HEX> r23=<HEX>,68
+700,r24=<HEX> r25=<HEX> r26=<HEX> r27=<HEX>,68
+701,r28=<HEX> r29=<HEX> r30=<HEX> r31=<HEX>,68
+702,Special Purpose Registers:,68
+703,lr=<HEX> cr=<HEX> xer=<HEX> ctr=<HEX>,68
+704,msr=<HEX> dear=<HEX> esr=<HEX> fpscr=<HEX>,68
+705,dbcr0=<HEX> dbsr=<HEX> ccr0=<HEX>,68
+706,Floating Point Status and Control Register: <HEX>,68
+707,exception summary........................<NUM>,68
+708,enabled exception summary................<NUM>,68
+710,overflow exception.......................<NUM>,68
+711,underflow exception......................<NUM>,68
+712,divide-by-zero exception.................<NUM>,68
+713,inexact exception........................<NUM>,68
+716,quiet NaN................................<NUM>,68
+718,minus normalized number..................<NUM>,68
+719,minus denormalized number................<NUM>,68
+721,plus denormalized number.................<NUM>,68
+722,plus normalized number...................<NUM>,68
+723,reserved.................................<NUM>,68
+724,invalid operation exception (int cnvt)...<NUM>,68
+725,enable invalid operation exceptions......<NUM>,68
+726,enable overflow exceptions...............<NUM>,68
+727,enable underflow exceptions..............<NUM>,68
+728,enable divide-by-zero exceptions.........<NUM>,68
+729,enable inexact exceptions................<NUM>,68
+730,enable non-IEEE mode.....................<NUM>,68
+731,round nearest............................<NUM>,68
+733,Floating Point Registers:,68
+196,<*> IpAddress(<IP>) Status(A),64
+299,"ciod: Error loading ../homme/build.Linux/preqx -n <NUM>: invalid or missing program image, No such file or directory",64
+15,mmcs_db_server has been started: <*> --useDatabase BGL --dbproperties <*> --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all,63
+231,Target=ido://<ID>/JTAG/<NUM> Message=Invalid JtagId = ffffffff,63
+76,machine check interrupt (bit=<HEX>): <*> <*> <*> <*>,62
+249,NodeCard is not fully functional,60
+363,BGLMaster has been started: ./BGLMaster --consoleip <IP> --consoleport <NUM> --configfile bglmaster.init --autorestart y,59
+947,"external input interrupt (unit=<HEX> bit=<HEX>): number of corrected SRAM errors has exceeded threshold, suppressing further interrupts of same type",57
+689,Machine Check Status Register: <HEX>,56
+386,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C <*> <*> <*> <*> <*>,54
+740,EndServiceAction is restarting the <*> cards in Midplane <*> as part of Service Action <NUM>,51
+359,Controlling BG/L rows [ <NUM> <NUM> <NUM> <NUM> <NUM> <NUM> <NUM> <NUM> ],50
+72,machine check interrupt (bit=<HEX>): L2 dcache unit data parity error,49
+235,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD is OK. MPGOOD ERROR LATCH IS ACTIVE. The <NUM>.<NUM> volt rail is OK. The <NUM>.<NUM> volt rail is OK.,49
+539,Node card status: no ALERTs are active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. Temperature Mask is not active. No temperature error. Temperature Limit Error Latch is clear. PGOOD IS NOT ASSERTED. PGOOD ERROR LATCH IS ACTIVE. MPGOOD IS NOT OK. MPGOOD ERROR LATCH IS ACTIVE. THE <NUM>.<NUM> VOLT RAIL IS NOT OK. THE <NUM>.<NUM> VOLT RAIL IS NOT OK.,49
+79,disable speculative access...............<NUM>,48
+80,close EDRAM pages as soon as possible....<NUM>,48
+81,size of scratchpad portion of L3.........<NUM> (0M),48
+82,disable all access to cache directory....<NUM>,48
+83,write buffer commit threshold............<NUM>,48
+84,size of DDR we are caching...............<NUM> (512M),48
+86,max number of outstanding prefetches.....<NUM>,48
+87,turn on hidden refreshes.................<NUM>,48
+88,disable write lines <NUM>:<NUM>..................<NUM>,48
+90,disable flagging of DDR UE's as major internal error.<NUM>,47
+99,number of lines with parity errors written to L3 EDRAMs...<NUM>,47
+101,memory and bus summary...........................<NUM>,47
+102,command manager unit summary.....................<NUM>,47
+106,state machine....................................<NUM>,47
+107,memory manager / command manager address parity..<NUM>,47
+108,regctl scancom interface.........................<NUM>,47
+110,capture valid.........<NUM>,47
+111,symbol................<NUM>,47
+112,mask..................<HEX>,47
+113,miscompare............<NUM>,47
+114,uncorrectable error...<NUM>,47
+115,address parity error..<NUM>,47
+116,correctable error.....<NUM>,47
+117,qw trapped............<NUM>,47
+118,chip select...........<NUM>,47
+387,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: <*> <*> <*> <*> <*> <*> <*>,46
+382,rts tree/torus link training failed: wanted: <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> C <*> <*> <*> Z+ Z-,45
+9,"ddr: excessive soft failures, consider replacing the card",41
+686,idoproxy communication failure: socket closed,41
+176,external input interrupt (unit=<HEX> bit=<HEX>): number of corrected SRAM errors has exceeded threshold,39
+1114,"ciod: for node <NUM>, incomplete data written to core file core.<NUM>",38
+537,"Error getting detailed hw info for node, caught java.io.IOException: Problems with the chip, could not <*> <*> <*>",35
+679,BGLMaster has been started: ./BGLMaster --consoleip <IP> --consoleport <NUM> --configfile bglmaster.init --autorestart y --db2profile /u/bgdb2cli/sqllib/db2profile --dbproperties db.properties,31
+247,PrepareForService is being done on this rack <*> by <*>,30
+831,fpr17=<HEX> ffffffff <*> <*>,30
+692,DDR failing info register: DDR Fail Info Register: <HEX>,29
+830,fpr16=<HEX> ffffffff <*> <*>,29
+277,"rts: kernel terminated for reason 1002rts: bad message header: too many packets, type=<NUM>, cpu=<NUM>, index=<NUM>, total=<NUM>, <*>",28
+828,fpr14=<HEX> ffffffff <*> <*>,28
+829,fpr15=<HEX> ffffffff <*> <*>,28
+130,<*> <*> <NUM>:1eeeeeee <NUM>:<NUM>,26
+142,<*> correctable errors exceeds threshold (iar <HEX> lr <HEX>),26
+297,<NUM>:000894a4 <NUM>:<NUM> <*> <NUM>:b0000040,26
+50,<*> <NUM>:1eeeeeee <NUM>:ffffffff <*>,25
+817,fpr2=<HEX> <NUM> <*> <*>,25
+818,fpr3=<HEX> <NUM> <*> <*>,25
+206,"ddr: Unable to steer rank=<NUM>, symbol=<NUM> - rank is already steering symbol <NUM>. Due to multiple symbols being over the <*>",24
+234,MidplaneSwitchController::sendTrain() port disconnected: R07-M1-L1-U19-E,24
+900,ciod: Error creating node map from file my_map.txt: No such file or directory,24
+207,"error threshold, consider replacing the card",23
+398,ciodb exited abnormally due to signal: Aborted,23
+814,machine check interrupt (bit=<HEX>): L2 dcache unit <*> <*> parity error,23
+204,"ddr: Unable to steer rank=<NUM>, symbol=<NUM> - rank is already steering symbol <NUM>. Due to multiple symbols being over the correctable e",22
+205,"rror threshold, consider replacing the card",22
+251,this link card is not fully functional,22
+834,fpr24=<HEX> ffffffff <*> <*>,22
+846,fpr9=<HEX> <NUM> <*> <*>,22
+221,"Problem communicating with <*> <*> iDo machine with LP of <*> caught java.lang.IllegalStateException: while executing <*> Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object [<ID>@/<IP>:<NUM> with image version <NUM> and card type <NUM>] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <NUM>, Reply Sequence Number = <NUM>, timedOut = true, retries = <NUM>, timeout = <NUM>, Expected Op Command = <NUM>, Actual Op Reply = <NUM>, Expected Sync Command = <NUM>, Actual Sync Reply = <NUM>)",21
+835,fpr25=<HEX> ffffffff <*> <*>,21
+836,fpr27=<HEX> ffffffff <*> <*>,21
+844,fpr6=<HEX> <NUM> <*> <*>,21
+154,Controlling BG/L rows [ <NUM> <NUM> <NUM> <NUM> ],20
+816,fpr1=<HEX> <NUM> <*> <*>,20
+864,fpr5=<HEX> <NUM> <*> <*>,20
+847,fpr11=<HEX> <NUM> <*> <*>,19
+109,DDR failing info register: <HEX>,18
+383,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C <*> <*> <*> <*>,18
+405,kernel panic,18
+811,mmcs_db_server has been started: ./mmcs_db_server --useDatabase BGL --dbproperties db.properties --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all --shutdown-timeout <NUM> --shutdown-timeout <NUM>,18
+833,<*> ffffffff d6ab5368 <*>,18
+888,fpr18=<HEX> ffffffff <*> <*>,18
+891,fpr21=<HEX> ffffffff <*> <*>,18
+890,fpr20=<HEX> ffffffff <*> <*>,17
+138,<*> <NUM>:1eeeeeee <NUM>:<NUM> <*>,16
+842,fpr12=<HEX> <*> <NUM> <*>,16
+889,fpr19=<HEX> ffffffff <*> <*>,16
+815,fpr0=<HEX> <*> <NUM> <*>,15
+892,fpr29=<HEX> ffffffff <*> <*>,15
+897,fpr28=<HEX> ffffffff <*> <*>,15
+252,no ethernet link,14
+280,MidplaneSwitchController::parityAlignment() pap failed: <*> <*> <*>,14
+319,MailboxMonitor::serviceMailboxes() lib_ido_error: <NUM> BGLERR_IDO_PKT_TIMEOUT connection lost to node/link/service card,14
+887,fpr0=<HEX> <NUM> <*> <*>,14
+287,ax=<NUM>,13
+294,", max=<NUM>",13
+793,fpr10=<HEX> <NUM> <*> <*>,13
+895,fpr23=<HEX> ffffffff <*> <*>,12
+290,mmcs_server exited abnormally due to signal: Aborted,11
+336,<*> <NUM>:<NUM> <NUM>:ffffffe8 <*>,11
+362,"Expected <NUM> active FanModules, but found <NUM> ( Found J300 J301 J302 J303 J304 <*> <*> <*> <*> ).",11
+376,<*> <NUM>:<NUM> <NUM>:000000e0 <NUM>:0008885c,11
+377,<NUM>:ffffc0c8 <*> <*> <NUM>:000894a8,11
+825,fpr10=<HEX> <*> <NUM> <*>,11
+896,fpr26=<HEX> ffffffff <*> <*>,11
+198,NodeCard VPD is corrupt,10
+222,"While initializing node card, ido with LP of <ID> caught java.lang.IllegalStateException: while executing <*> Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object [<ID>@/<IP>:<NUM> with image version <NUM> and card type <NUM>] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <NUM>, Reply Sequence Number = <NUM>, timedOut = true, retries = <NUM>, timeout = <NUM>, Expected Op Command = <NUM>, Actual Op Reply = <NUM>, Expected Sync Command = <NUM>, Actual Sync Reply = <NUM>)",10
+284,external input interrupt (unit=<HEX> bit=<HEX>): uncorrectable torus error,10
+285,Torus non-recoverable error DCRs follow.,10
+391,rts tree/torus link training failed: wanted: <*> C X+ X- Y+ Y- Z+ Z- got: <*> C <*> <*> <*>,10
+854,fpr12=<HEX> <NUM> <*> <*>,10
+894,fpr22=<HEX> ffffffff <*> <*>,10
+195,BglIdoChip table has <NUM> IDOs with the same IP address (<IP>),9
+199,"While initializing node card, ido with LP of <ID> caught java.lang.IllegalStateException: IDo is not in functional state -- currently in state COMMUNICATION_ERROR",9
+233,mmcs_server exited normally with exit code <NUM>,9
+845,fpr8=<HEX> <NUM> <*> <*>,9
+893,fpr30=<HEX> ffffffff <*> <*>,9
+200,<*> <*> <NUM>:<NUM> <NUM>:00089b08,8
+217,<*> <NUM>:<NUM> <NUM>:000c65b0 <*>,8
+375,VALIDATE_LOAD_IMAGE_CRC_IN_DRAM,8
+755,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.net.SocketException: Broken pipe,8
+757,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,8
+758,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,8
+759,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,8
+760,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,8
+824,fpr9=<HEX> <*> <NUM> c01c0000,8
+869,fpr13=<HEX> <NUM> <*> <*>,8
+1056,fpr4=<HEX> <NUM> <*> <*>,8
+144,<*> <NUM>:1eeeeeee <*> <NUM>:<NUM>,7
+215,<*> <NUM>:<NUM> <*> <NUM>:000d0000,7
+255,<NUM>:000c5fd8 <NUM>:000c65b0 <*> <*>,7
+256,<NUM>:000c8880 <NUM>:<NUM> <*> <*>,7
+761,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,7
+762,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,7
+898,fpr31=<HEX> ffffffff <*> <*>,7
+194,BGLMaster has been started: ./BGLMaster --consoleip <IP> --consoleport <NUM> --configfile bglmaster.init,6
+307,<*> <*> xer:<NUM> ctr:<NUM>,6
+360,"Problem communicating with service card, ido chip: <ID>. java.lang.IllegalStateException: IDo is not in functional state -- currently in state COMMUNICATION_ERROR",6
+392,rts tree/torus link training failed: wanted: A B C X+ X- Y+ Y- Z+ Z- got: <*> <*> <*> <*> <*> <*>,6
+476,<NUM>:ffffffe0 <*> <*> <NUM>:<NUM>,6
+508,lr:<NUM> <*> xer:<NUM> <*>,6
+643,No power module U58 found found on link card,6
+52,<NUM>:1fefff40 <*> <NUM>:1fefff60 <*>,5
+121,"PrepareForService is being done on this card(mLctn(<LOC>), <*> mLp(<ID>), mIp(<IP>), mType(<NUM>)) by root",5
+224,NodeCard temperature sensor chip <*> is not accessible,5
+272,machine state register: machine state register: machine state register: machine state register: machine state register: machine,5
+273,state register: machine state register: machine state register: machine state register: machine state register: machine state re,5
+274,gister: machine state register: machine state register: machine state register: machine state register: machine state register:,5
+546,"Error sending packet on tree network, packet at address <NUM> is not aligned",5
+763,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,5
+764,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,5
+1019,fpr7=<HEX> <*> <NUM> <*>,5
+1026,<*> <*> <NUM> 3ff00000,5
+1062,fpr7=<HEX> <NUM> <*> <*>,5
+64,<*> <*> <NUM>:000865b0 <NUM>:00089ae0,4
+269,"Problem reading the ethernet arl entries fro the service card: java.lang.IllegalStateException: while executing I2C Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object [<ID>@/<IP>:<NUM> with image version <NUM> and card type <NUM>] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <NUM>, Reply Sequence Number = <NUM>, timedOut = true, retries = <NUM>, timeout = <NUM>, Expected Op Command = <NUM>, Actual Op Reply = <NUM>, Expected Sync Command = <NUM>, Actual Sync Reply = <NUM>)",4
+373,"Target=ido://<ID>/JTAG/<NUM> Message=JtagId All all zeros, power good may be low",4
+388,rts tree/torus link training failed: wanted: A <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> Y- Z+,4
+420,EndServiceAction <NUM> was performed upon <*> by <*>,4
+443,power module status fault detected on node card. status registers are: <NUM>/<NUM>/<NUM>/<NUM>,4
+445,<NUM>:000c8818 <NUM>:<NUM> <NUM>:000c9cd0 <NUM>:000c94a8,4
+469,<NUM>:<NUM> <NUM>:0fee0710 <*> <*>,4
+662,Local PGOOD error latched on link card,4
+752,"com.ibm.bgldevices.BulkPowerModule with VPD of com.ibm.bgldevices.BulkPowerModule$VpdReply: IBM Part Number: 53P5763, Vendor: Cherokee International, Vendor Serial Number: <NUM>, Assembly Revision:  .A, Code Revision: B.<NUM>, Manufacture Date: during week <NUM> of <NUM>, Manufacture Location: Tustin, CA, USA is usable but not a supported version",4
+756,Hardware monitor caught java.lang.IllegalStateException: while executing I2C Operation caught java.net.SocketException: Broken pipe and is stopping,4
+791,Exception Syndrome Register: <HEX>,4
+940,instance of a correctable ddr. RAS KERNEL INFO <NUM> microseconds spent in the rbs signal handler during <NUM> calls. <NUM> microseconds was the maximum time for a single instance of a correctable ddr.,4
+941,"max time in a cr RAS KERNEL INFO <NUM> total interrupts. <NUM> critical input interrupts. <NUM> microseconds total spent on critical input interrupts, <NUM> microseconds max time in a critical input interrupt.",4
+129,ciod: sendMsgToDebugger: error sending PROGRAM_EXITED message to debugger.,3
+135,<*> <NUM>:000000e3 <NUM>:00085fd8 <NUM>:<NUM>,3
+201,<NUM>:ffffca68 <NUM>:<NUM> <NUM>:000894a4 <NUM>:ffffca68,3
+229,Target=ido://<ID>/JTAG/<NUM> Message=Pll failed to lock,3
+230,Target=ido://<ID>/JTAG/<NUM> Message=ScomError,3
+257,<NUM>:00085fd8 <NUM>:000865b0 <*> <*>,3
+313,<NUM>:1feaa410 <NUM>:<NUM> <NUM>:fff9d8b0 <NUM>:b1140400,3
+314,<NUM>:1feaa340 <*> <*> <NUM>:1feaa4c0,3
+341,mmcs_server exited abnormally due to signal: Segmentation fault,3
+486,<NUM>:<NUM> <*> <*> <NUM>:0fea0710,3
+585,L3 major internal error,3
+619,<*> <*> <NUM>:<NUM> <NUM>:0023ff70,3
+668,<*> <*> <NUM>:<NUM> <NUM>:003b7710,3
+669,<*> <*> xer:<NUM> ctr:0014ac7c,3
+765,While setting fan speed caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,3
+766,While reading FanModule caught java.lang.IllegalStateException: while executing I2C Operation caught java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.lang.IllegalStateException: client not in a usable state because java.net.SocketException: Broken pipe,3
+979,fpr30=<HEX> <*> <NUM> <*>,3
+1050,fpr8=<HEX> <*> <*> 3fe00000,3
+67,<*> <NUM>:<NUM> <*> <NUM>:ffffffff,2
+73,<NUM>:<NUM> <NUM>:00089b10 <NUM>:00089b08 <*>,2
+120,<NUM>:<NUM> <NUM>:ffffffff <*> <*>,2
+190,<*> <NUM>:<NUM> <*> <NUM>:1fefff60,2
+258,<*> <NUM>:1eeeeeee <NUM>:2e8ba2e9 <*>,2
+298,x=<NUM>,2
+300,ciodb exited normally with exit code <NUM>,2
+301,<*> <NUM>:0d8e7c40 <NUM>:1eeeeeee <*>,2
+315,<NUM>:<NUM> <NUM>:1feaa4c0 <NUM>:1feaa3b0 <NUM>:1feaa3a0,2
+316,lr:0012cd60 cr:200024c4 xer:<NUM> ctr:0012cce8,2
+353,monitor caught java.lang.UnsupportedOperationException: power module <*> not present and is stopping,2
+354,While inserting monitor info into DB caught java.lang.NullPointerException,2
+378,"Problem communicating with service card, ido chip: <ID>. java.lang.IllegalStateException: while executing CONTROL Operation caught java.lang.RuntimeException: Communication error: (DirectIDo for com.ibm.ido.DirectIDo object [<ID>@/<IP>:<NUM> with image version <NUM> and card type <NUM>] is in state = COMMUNICATION_ERROR, sequenceNumberIsOk = false, ExpectedSequenceNumber = <NUM>, Reply Sequence Number = <NUM>, timedOut = true, retries = <NUM>, timeout = <NUM>, Expected Op Command = <NUM>, Actual Op Reply = <NUM>, Expected Sync Command = <NUM>, Actual Sync Reply = <NUM>)",2
+379,idoproxydb hit ASSERT condition: ASSERT expression=!(nMsgLen > <HEX>) Source file=idomarshalerio.cpp Source line=<NUM> Function=int IdoMarshalerRecvBuffer::ReadBlock(IdoMsg::IdoMsgHdr*&),2
+390,rts tree/torus link training failed: wanted: C X+ X- Y+ Y- Z+ Z- got: C X+ Y- Z-,2
+394,<NUM>:000210f8 <NUM>:<NUM> <*> <NUM>:000c8550,2
+413,mmcs_db_server has been started: ./mmcs_db_server --useDatabase BGL --dbproperties serverdb.properties --iolog /bgl/BlueLight/logs/BGL --reconnect-blocks all --no-reconnect-blocks,2
+417,<*> <NUM>:0000000d <NUM>:<NUM> <*>,2
+418,<NUM>:ffffffff <NUM>:<NUM> <*> <NUM>:0feea440,2
+421,<*> <NUM>:<NUM> <NUM>:00089cd0 <NUM>:000894a8,2
+425,<*> <NUM>:<NUM> <*> <NUM>:ff00ff00,2
+440,lr:0000a4c0 cr:400024e2 xer:<NUM> <*>,2
+479,<*> <*> <NUM>:<NUM> <NUM>:00378d10,2
+495,<NUM>:00378c80 <NUM>:0fea0570 <NUM>:1eeeeeee <*>,2
+552,rts assertion failed: `personality->version == BGLPERSONALITY_VERSION' in `void start()' at start.cc:<NUM>,2
+562,<NUM>:<NUM> <*> <*> <NUM>:0fea06f0,2
+620,<NUM>:<NUM> <*> <NUM>:00005c30 <NUM>:0fee9770,2
+623,<NUM>:003b0000 <NUM>:003b0000 <*> <*>,2
+630,<*> <NUM>:0feea610 <NUM>:1eeeeeee <*>,2
+633,<NUM>:0021fa14 <*> <NUM>:00282c30 <*>,2
+651,<NUM>:<NUM> <*> <*> <NUM>:0fea0700,2
+655,<NUM>:0fee0700 <*> <NUM>:002a0000 <NUM>:<NUM>,2
+659,<NUM>:<NUM> <NUM>:0022536c <*> <*>,2
+741,Target=ido://<ID>/JTAG/<NUM> Message=Invalid JtagId = ffffffff Run environmental monitor to diagnose possible hardware failure.,2
+812,idoproxy communication failure: BGLERR_IDO_PKT_TIMEOUT connection lost to node/link/service card,2
+813,"ciod: In packet from node <NUM>.<NUM> (<LOC>), message still ready for node <NUM> <*> <NUM> <NUM> <NUM>)",2
+819,<*> <*> 0ffaa000 bfd98f2f,2
+837,<*> <*> 724b8988 bfdea458,2
+849,<*> <*> 48b0e5c1 bfd7fac0,2
+856,<*> <*> 3689c9ed bfd7fba9,2
+862,fpr13=<HEX> 004c8328 <*> <*>,2
+863,<*> <*> b6976eae bfdc2100,2
+870,<*> <*> 19cd9b6c bfb870b9,2
+876,<*> <*> 98ea8be4 3f5e6e65,2
+882,<*> <*> c1d36c4c 3f627cf5,2
+899,MidplaneSwitchController::clearPort() bll_clear_port failed: R63-M0-L0-U19-A,2
+902,<*> 7ffff640 <*> 7ffff620,2
+907,<*> 0ffcb46c <NUM> 7ffff720,2
+943,fpr2=<HEX> <*> <*> <NUM>,2
+946,fpr13=<HEX> <*> <*> fffffffc,2
+1011,"dear <HEX> (<NUM> RAS KERNEL INFO Kernel detected <NUM> integer alignment exceptions (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX> (<NUM>) iar <HEX>, dear <HEX>",2
+1031,<*> 3f4fffff fffffe7a 3f4fffff,2
+1036,fpr11=<HEX> <*> <*> <NUM>,2
+1051,fpr11=<HEX> <*> <NUM> <*>,2
+1063,fpr31=<HEX> 3fc86306 <*> <*>,2
+1069,<*> <*> 92636fd5 bfb270e7,2
+1099,<*> bf216810 e50a1cb9 3f34ce3d,2
+1103,<*> <*> d9d7bdbb 3ddb7cdf,2
+74,<NUM>:00082d70 <NUM>:00082d78 <NUM>:<NUM> <NUM>:00082d78,1
+131,<NUM>:000558a0 <NUM>:1eeeeeee <NUM>:0178fa90 <NUM>:0002ac00,1
+133,<NUM>:0000055f <NUM>:0c5cc1e0 <NUM>:<NUM> <NUM>:04ed1b98,1
+134,<NUM>:000012c0 <NUM>:0000055f <NUM>:<NUM> <NUM>:04ecf0a0,1
+136,<NUM>:<NUM> <NUM>:ffff96e0 <NUM>:fffbccf0 <NUM>:0f554c48,1
+137,<NUM>:0f4c4108 <NUM>:0d563fc0 <NUM>:0d7679b8 <NUM>:<NUM>,1
+139,<NUM>:004d96ac <NUM>:0d6323c0 <NUM>:07bd4840 <NUM>:0567a810,1
+140,<NUM>:0007d000 <NUM>:0b798900 <NUM>:<NUM> <NUM>:00090b40,1
+143,<NUM>:00000fc5 <NUM>:0007d000 <NUM>:fffa8840 <NUM>:0006d600,1
+145,<NUM>:069df3b0 <NUM>:06b563b0 <NUM>:066ccbc0 <NUM>:004d8f30,1
+146,<NUM>:0deed738 <NUM>:0d9ccf30 <NUM>:0f5ef850 <NUM>:0f572850,1
+147,<NUM>:0f6e9850 <NUM>:0daa7b30 <NUM>:0f66c850 <NUM>:0df5ad38,1
+148,<NUM>:0da3a530 <NUM>:059674c0 <NUM>:0dfc8338 <NUM>:0e110530,1
+149,<NUM>:00001f82 <NUM>:b1144000 <NUM>:06412ce0 <NUM>:0cdc1fe0,1
+150,<NUM>:00a2104c <NUM>:0007e080 <NUM>:06412ce0 <NUM>:<NUM>,1
+151,<NUM>:0cdc1fe0 <NUM>:<NUM> <NUM>:009e7400 <NUM>:1fea8b80,1
+152,<NUM>:006af9f4 <NUM>:007c1fb0 <NUM>:00007e08 <NUM>:007c2000,1
+170,<NUM>:0035fd54 <NUM>:1fea9830 <NUM>:1eeeeeee <NUM>:007c2130,1
+171,<NUM>:1fea96f0 <NUM>:<NUM> <NUM>:02a02600 <NUM>:0098a3b0,1
+172,<NUM>:0045b788 <NUM>:1eeeeeee <NUM>:009823a0 <NUM>:02a02600,1
+173,<NUM>:029fa5f0 <NUM>:<NUM> <NUM>:066aa9b0 <NUM>:066a29a0,1
+174,<NUM>:<NUM> <NUM>:1fea98c0 <NUM>:0000000e <NUM>:006af8d0,1
+178,<NUM>:00000bd5 <NUM>:071c9ae0 <NUM>:00002f54 <NUM>:<NUM>,1
+179,<NUM>:002366e0 <NUM>:002363b8 <NUM>:00388c50 <NUM>:0038d720,1
+181,<NUM>:10cae050 <NUM>:b1150400 <NUM>:fff1f0fc <NUM>:b1150400,1
+182,<NUM>:30008e90 <NUM>:30008f40 <NUM>:<NUM> <NUM>:30008e30,1
+183,<NUM>:01360ec8 <NUM>:0fea05d0 <NUM>:1eeeeeee <NUM>:01300fc8,1
+184,<NUM>:01360ec8 <NUM>:01300fc8 <NUM>:000001ff <NUM>:<NUM>,1
+185,<NUM>:000001ff <NUM>:1eeeeeee <NUM>:0fee0b88 <NUM>:0000003a,1
+186,<NUM>:0fea0700 <NUM>:000000ff <NUM>:0000000d <NUM>:00c80d80,1
+187,<NUM>:00c7a218 <NUM>:003223e0 <NUM>:00c7a368 <NUM>:01d56830,1
+188,<NUM>:00c80d48 <NUM>:00f97c30 <NUM>:00926dc0 <NUM>:00b0f6b0,1
+189,<NUM>:05ff6fc0 <NUM>:b1150800 <NUM>:fff1f0fc <NUM>:b1150800,1
+191,<NUM>:0000c000 <NUM>:0000c000 <NUM>:<NUM> <NUM>:1fea9f64,1
+192,<NUM>:000003ff <NUM>:0000003f <NUM>:0000003f <NUM>:<NUM>,1
+193,<NUM>:06a55c20 <NUM>:06a55c1c <NUM>:<NUM> <NUM>:1feaa420,1
+208,<NUM>:08958fe0 <NUM>:1fea9330 <NUM>:1eeeeeee <NUM>:08958fd0,1
+209,<NUM>:1fea9a28 <NUM>:000e3760 <NUM>:00016bf0 <NUM>:0000000b,1
+210,<NUM>:00788f60 <NUM>:00005afc <NUM>:0d476760 <NUM>:0d6ebda0,1
+220,<NUM>:05bd2790 <NUM>:b1151000 <NUM>:fff09d8c <NUM>:b1151000,1
+226,NodeCard VPD chip is not accessible,1
+227,"While initializing node card, ido with LP of <ID> caught java.lang.NullPointerException",1
+228,"Node card status: ALERT <NUM>, ALERT <NUM>, ALERT <NUM>, ALERT <NUM> is (are) active. Clock Mode is Low. Clock Select is Midplane. Phy JTAG Reset is asserted. ASIC JTAG Reset is not asserted. TEMPERATURE MASK IS ACTIVE. No temperature error. Temperature Limit Error Latch is clear. PGOOD is asserted. PGOOD error latch is clear. MPGOOD is OK. MPGOOD error latch is clear. The <NUM>.<NUM> volt rail is OK. The <NUM>.<NUM> volt rail is OK.",1
+236,"e error threshold, consider replacing the card",1
+237,<NUM>:020031c0 <NUM>:199670d0 <NUM>:1eeeeeee <NUM>:009e8390,1
+238,<NUM>:b1144000 <NUM>:b1144000 <NUM>:009e7f40 <NUM>:00a29bb0,1
+239,<NUM>:009e8730 <NUM>:<NUM> <NUM>:009e8730 <NUM>:00006c00,1
+240,<NUM>:4040c4e2 <NUM>:1eeeeeee <NUM>:009e7f40 <NUM>:009a9a20,1
+241,<NUM>:00a29bb0 <NUM>:<NUM> <NUM>:009e7d30 <NUM>:009e7b20,1
+242,<NUM>:005cd234 <NUM>:009e8340 <NUM>:<NUM> <NUM>:0000001f,1
+243,lr:004799e4 cr:4040c4e2 xer:<NUM> ctr:00481f5c,1
+259,<NUM>:14048d78 <NUM>:1416a548 <NUM>:140d9a08 <NUM>:14048ec8,1
+260,<NUM>:1416a3f8 <NUM>:140457a8 <NUM>:141f7968 <NUM>:141fb088,1
+261,<NUM>:140d6070 <NUM>:14166bb0 <NUM>:141fae10 <NUM>:14048c50,1
+262,<NUM>:140d9790 <NUM>:1416a2d0 <NUM>:141f7840 <NUM>:14166d00,1
+263,<NUM>:06f4b0b8 <NUM>:140d6198 <NUM>:141f7818 <NUM>:14166cd8,1
+264,<NUM>:<NUM> <NUM>:141faf38 <NUM>:140d62e8 <NUM>:14166e28,1
+265,<NUM>:000b2f60 <NUM>:000b2f50 <NUM>:0000911c <NUM>:000b2f30,1
+266,<NUM>:000b2ee0 <NUM>:1eeeeeee <NUM>:0000419b <NUM>:001066c0,1
+270,parity error.......<NUM>,1
+271,machine state register:,1
+288,<NUM>:08836a60 <NUM>:b1151400 <NUM>:fff1f0dc <NUM>:b1151400,1
+289,MailboxMonitor::serviceMailboxes() lib_ido_error: <NUM> unexpected socket error: Broken pipe,1
+292,<NUM>:0000085d <NUM>:1fea89d0 <NUM>:1eeeeeee <NUM>:09470ef4,1
+293,<NUM>:0000012c <NUM>:0831a460 <NUM>:0831a460 <NUM>:00000e66,1
+295,<NUM>:0691eb70 <NUM>:b1140400 <NUM>:fff1f0dc <NUM>:b1140400,1
+296,<NUM>:0f4ca300 <NUM>:<NUM> <NUM>:0691eb40 <NUM>:1fea8d40,1
+302,<NUM>:<NUM> <NUM>:0f812740 <NUM>:0f812b00 <NUM>:0f812b40,1
+303,<NUM>:0e812700 <NUM>:0e812740 <NUM>:0e812b00 <NUM>:<NUM>,1
+304,<NUM>:01fabd68 <NUM>:019abdd8 <NUM>:019abd98 <NUM>:019ab9d8,1
+305,<NUM>:019ab998 <NUM>:0f012b38 <NUM>:0f012af8 <NUM>:0f012700,1
+306,<NUM>:0f012738 <NUM>:01fabdd8 <NUM>:01fabda0 <NUM>:01fab9e0,1
+308,<NUM>:<NUM> <NUM>:0f7e7940 <NUM>:0f7e7d00 <NUM>:0f7e7d40,1
+309,<NUM>:0e7e7900 <NUM>:0e7e7940 <NUM>:0e7e7d00 <NUM>:<NUM>,1
+310,<NUM>:01f80f68 <NUM>:01980fd8 <NUM>:01980f98 <NUM>:01980bd8,1
+311,<NUM>:01980b98 <NUM>:0efe7d38 <NUM>:0efe7cf8 <NUM>:0efe7900,1
+312,<NUM>:0efe7938 <NUM>:01f80fd8 <NUM>:01f80fa0 <NUM>:01f80be0,1
+317,<NUM>:02000a8a <NUM>:1feaa370 <NUM>:1eeeeeee <NUM>:002129d0,1
+321,<NUM>:1fea443c <NUM>:ba1cfa4f <NUM>:003e98e0 <NUM>:<NUM>,1
+322,<NUM>:0347ed40 <NUM>:01b00000 <NUM>:0442eda0 <NUM>:<NUM>,1
+323,<NUM>:5d93e823 <NUM>:001f0000 <NUM>:5d93e823 <NUM>:013b5ca8,1
+324,<NUM>:0fe9fa90 <NUM>:1eeeeeee <NUM>:0fee0768 <NUM>:0fee0768,1
+325,<NUM>:0fea0740 <NUM>:000001cb <NUM>:0000a774 <NUM>:0fee0740,1
+326,<NUM>:0fee072c <NUM>:<NUM> <NUM>:0fea8738 <NUM>:087d2350,1
+327,<NUM>:0011e990 <NUM>:0feea7e0 <NUM>:1eeeeeee <NUM>:08b14d30,1
+328,<NUM>:d2f1a9fc <NUM>:<NUM> <NUM>:08b19588 <NUM>:08bd90a8,1
+329,<NUM>:0022af90 <NUM>:<NUM> <NUM>:0022c5d0 <NUM>:0022d570,1
+330,<NUM>:fffffefa <NUM>:1eeeeeee <NUM>:00252d68 <NUM>:08d1aec0,1
+331,<NUM>:08d14ff0 <NUM>:08d079a0 <NUM>:08b18ef8 <NUM>:08bd8a18,1
+332,<NUM>:08b146a8 <NUM>:<NUM> <NUM>:08b146b0 <NUM>:08bd8a20,1
+333,<NUM>:08b18f00 <NUM>:08b1e690 <NUM>:08c207a0 <NUM>:08d0b4a0,1
+334,<NUM>:087c4f30 <NUM>:000001f7 <NUM>:<NUM> <NUM>:087886d0,1
+335,<NUM>:045364c0 <NUM>:045dbc80 <NUM>:<NUM> <NUM>:0032b690,1
+337,<NUM>:008d7190 <NUM>:1eeeeeee <NUM>:0002b4f4 <NUM>:0fee1424,1
+338,<NUM>:0fea0740 <NUM>:<NUM> <NUM>:045dbc80 <NUM>:008d86c0,1
+339,<NUM>:00f9ce00 <NUM>:0032b690 <NUM>:01abdb40 <NUM>:<NUM>,1
+340,<NUM>:008d6640 <NUM>:045dbc80 <NUM>:045364c0 <NUM>:<NUM>,1
+342,<NUM>:00000f0d <NUM>:02e05990 <NUM>:00003c34 <NUM>:<NUM>,1
+343,<NUM>:00238bb8 <NUM>:00238e68 <NUM>:<NUM> <NUM>:00238e50,1
+344,<NUM>:00238a30 <NUM>:00238ce0 <NUM>:00238aa0 <NUM>:<NUM>,1
+345,<NUM>:00238df0 <NUM>:00238ac8 <NUM>:0038b360 <NUM>:0038fe30,1
+346,<NUM>:0038b380 <NUM>:00238b70 <NUM>:00238df8 <NUM>:00238e20,1
+347,<NUM>:bfee7466 <NUM>:0fee9b40 <NUM>:1eeeeeee <NUM>:01dc0f4c,1
+348,<NUM>:0000b3db <NUM>:000001d0 <NUM>:<NUM> <NUM>:0038adf0,1
+349,<NUM>:0000000a <NUM>:00a9cb80 <NUM>:<NUM> <NUM>:ffffffff,1
+350,<NUM>:00005c30 <NUM>:<NUM> <NUM>:002398a0 <NUM>:01dbf2a0,1
+351,<NUM>:09277d28 <NUM>:09293a68 <NUM>:096c9368 <NUM>:09707a38,1
+352,<NUM>:000001f4 <NUM>:0000000c <NUM>:0036b7d8 <NUM>:<NUM>,1
+356,DeclareServiceNetworkCharacteristics has been run but the DB is not empty,1
+357,DeclareServiceNetworkCharacteristics has been run with the force option but the DB is not empty,1
+358,Added <NUM> subnets and <NUM> addresses to DB,1
+366,idoproxy exited normally with exit code <NUM>,1
+380,idoproxydb hit ASSERT condition: ASSERT expression=!(RecvMsgHdr.ulLen > <HEX>) Source file=idomarshalerio.cpp Source line=<NUM> Function=virtual int IdoMarshalerIo::RunRecv(),1
+395,<NUM>:167f5ff0 <NUM>:13ec5b80 <NUM>:17c63000 <NUM>:<NUM>,1
+396,<NUM>:17c63c00 <NUM>:00009c00 <NUM>:13ecf780 <NUM>:<NUM>,1
+397,<NUM>:17c64550 <NUM>:167f7260 <NUM>:13ecf870 <NUM>:13ecf770,1
+407,<NUM>:00158e00 <NUM>:0feea1a0 <NUM>:1eeeeeee <NUM>:00e4bc60,1
+408,<NUM>:<NUM> <NUM>:00220aa0 <NUM>:00004c42 <NUM>:0feea1b0,1
+414,<NUM>:1b3acb30 <NUM>:18709e10 <NUM>:10115c70 <NUM>:10115b70,1
+415,<NUM>:0000e208 <NUM>:1feaa590 <NUM>:1eeeeeee <NUM>:001f9280,1
+416,<NUM>:0021d210 <NUM>:1feaa59c <NUM>:1feaa5a0 <NUM>:1feaa5a4,1
+419,<NUM>:001f9c00 <NUM>:<NUM> <NUM>:001f9280 <NUM>:0021d200,1
+422,<NUM>:<NUM> <NUM>:001ea6fc <NUM>:0feea380 <NUM>:00212cd0,1
+423,<NUM>:0081a2f0 <NUM>:<NUM> <NUM>:0feea380 <NUM>:009ec660,1
+424,lr:0014b240 cr:480042e4 xer:<NUM> ctr:001658c0,1
+426,<NUM>:0111ba70 <NUM>:0101ba60 <NUM>:<NUM> <NUM>:0feea350,1
+427,<NUM>:00210df0 <NUM>:<NUM> <NUM>:0feea390 <NUM>:0111ef00,1
+428,<NUM>:880024e2 <NUM>:1eeeeeee <NUM>:001b0000 <NUM>:001b0000,1
+429,<NUM>:001b0000 <NUM>:001b0000 <NUM>:001b0000 <NUM>:008ddc70,1
+430,<NUM>:00b5fd60 <NUM>:001ecccc <NUM>:<NUM> <NUM>:0091e170,1
+431,<NUM>:4c00010d <NUM>:4c00010d <NUM>:0089dc60 <NUM>:<NUM>,1
+432,lr:00107b9c cr:880224e4 xer:<NUM> ctr:0013c18c,1
+433,external input interrupt (unit=<HEX> bit=<HEX>): tree header with no target waiting,1
+434,<NUM>:000007a8 <NUM>:0903ce20 <NUM>:000084ae <NUM>:<NUM>,1
+435,<NUM>:000018e3 <NUM>:000000f5 <NUM>:000002c4 <NUM>:001f7a58,1
+436,<NUM>:089af7b0 <NUM>:0026e740 <NUM>:00997ee0 <NUM>:00997e70,1
+437,<NUM>:090337e8 <NUM>:<NUM> <NUM>:0971de18 <NUM>:0971e638,1
+438,<NUM>:<NUM> <NUM>:002cf5e0 <NUM>:0030b3b8 <NUM>:00274fb0,1
+439,<NUM>:<NUM> <NUM>:00272b10 <NUM>:008c7560 <NUM>:001fd2f8,1
+441,<NUM>:00000bb8 <NUM>:00000bb8 <NUM>:002b09b0 <NUM>:094c4df0,1
+442,<NUM>:1feaa680 <NUM>:1feaa748 <NUM>:094c4de8 <NUM>:0022a210,1
+444,<NUM>:00211a50 <NUM>:<NUM> <NUM>:0feea3c0 <NUM>:00b5d6b0,1
+446,<NUM>:0000c000 <NUM>:1fea9d90 <NUM>:1eeeeeee <NUM>:1a398000,1
+447,<NUM>:18429ff0 <NUM>:0c287f40 <NUM>:1a3a4000 <NUM>:<NUM>,1
+448,<NUM>:1a3a4c00 <NUM>:0000cc00 <NUM>:0c294b40 <NUM>:<NUM>,1
+449,<NUM>:1a3a4f10 <NUM>:1842a5d0 <NUM>:0c294c30 <NUM>:0c294b30,1
+450,<NUM>:0036d808 <NUM>:0fee8af0 <NUM>:1eeeeeee <NUM>:006c20d0,1
+451,<NUM>:00007ef4 <NUM>:b1144000 <NUM>:0ae73210 <NUM>:0947d370,1
+452,<NUM>:0af7d898 <NUM>:001fbd00 <NUM>:0ae73210 <NUM>:<NUM>,1
+453,<NUM>:094fd380 <NUM>:0947d370 <NUM>:b1144000 <NUM>:<NUM>,1
+454,<NUM>:0adf3200 <NUM>:0917d310 <NUM>:091fd320 <NUM>:0fee8c80,1
+455,<NUM>:<NUM> <NUM>:09faec80 <NUM>:0001fbd0 <NUM>:09faecd0,1
+456,<NUM>:01a86cd4 <NUM>:000000af <NUM>:0fee93b0 <NUM>:01a86cdc,1
+457,<NUM>:<NUM> <NUM>:0fee97f8 <NUM>:0fee94f0 <NUM>:074ac9e4,1
+458,<NUM>:800006a7 <NUM>:0feea300 <NUM>:1eeeeeee <NUM>:0bdfa920,1
+459,<NUM>:0bde3578 <NUM>:0001b588 <NUM>:<NUM> <NUM>:800006a7,1
+460,<NUM>:<NUM> <NUM>:0bde0038 <NUM>:03a92320 <NUM>:03a92f70,1
+461,<NUM>:0422afa0 <NUM>:03e5efa0 <NUM>:03a92fa0 <NUM>:<NUM>,1
+462,<NUM>:0bdf73e0 <NUM>:089ed1fc <NUM>:00228ed0 <NUM>:<NUM>,1
+463,<NUM>:0feea490 <NUM>:0feea498 <NUM>:<NUM> <NUM>:09a0ef90,1
+464,<NUM>:017ffcd0 <NUM>:<NUM> <NUM>:017ffc60 <NUM>:00f83ea0,1
+465,<NUM>:001470b8 <NUM>:0fea03b0 <NUM>:1eeeeeee <NUM>:05cdb3e0,1
+466,<NUM>:01cdb4e0 <NUM>:01cdadc0 <NUM>:0a013960 <NUM>:05cdb3d0,1
+467,<NUM>:05ce2cd0 <NUM>:<NUM> <NUM>:0033ba1c <NUM>:0014704c,1
+468,<NUM>:0fea04c8 <NUM>:1eeeeeee <NUM>:05cdb550 <NUM>:01cdb5c0,1
+470,<NUM>:0fee06fc <NUM>:01cdb4e0 <NUM>:05cdb3e0 <NUM>:01cdadc0,1
+471,<NUM>:0fea0680 <NUM>:0a013cc0 <NUM>:0a013940 <NUM>:09d31300,1
+472,<NUM>:09baae88 <NUM>:0000015e <NUM>:01803f98 <NUM>:4c00080b,1
+473,<NUM>:<NUM> <NUM>:0a5b2910 <NUM>:0feea610 <NUM>:0000000c,1
+474,<NUM>:0017b5e8 <NUM>:0017b030 <NUM>:0017afcc <NUM>:0feea640,1
+475,<NUM>:0feea610 <NUM>:<NUM> <NUM>:0000015e <NUM>:0000015e,1
+477,<NUM>:000000a9 <NUM>:000000de <NUM>:000000df <NUM>:0fea0710,1
+478,<NUM>:0153e2f0 <NUM>:0033b2a0 <NUM>:010afa30 <NUM>:090a1df0,1
+480,<NUM>:00002fff <NUM>:1fea89f0 <NUM>:1eeeeeee <NUM>:0851f718,1
+481,<NUM>:000025f8 <NUM>:1eeeeeee <NUM>:05b1f6a0 <NUM>:02a00078,1
+482,<NUM>:0028e750 <NUM>:1fea9d00 <NUM>:00c80230 <NUM>:<NUM>,1
+483,<NUM>:00312c00 <NUM>:<NUM> <NUM>:1fea9bd4 <NUM>:1fea9c40,1
+484,<NUM>:<NUM> <NUM>:01306b40 <NUM>:0906e590 <NUM>:0fea0550,1
+485,<NUM>:01306c00 <NUM>:1eeeeeee <NUM>:00002bdb <NUM>:0fee119c,1
+487,<NUM>:01505b70 <NUM>:0033b2a0 <NUM>:01306a70 <NUM>:09084df0,1
+488,<NUM>:00002e67 <NUM>:0feea5b0 <NUM>:1eeeeeee <NUM>:09f940d0,1
+489,<NUM>:00001a90 <NUM>:0002e670 <NUM>:0000020c <NUM>:08e78ea0,1
+490,<NUM>:000000dc <NUM>:08ea7660 <NUM>:000006a1 <NUM>:<NUM>,1
+491,<NUM>:<NUM> <NUM>:00d842b0 <NUM>:00ddab50 <NUM>:0026e740,1
+492,lr:0010e064 cr:4440482c xer:<NUM> ctr:00113b58,1
+493,<NUM>:0feea9fc <NUM>:001f6854 <NUM>:001f6850 <NUM>:0feea9b8,1
+494,<NUM>:001f684c <NUM>:<NUM> <NUM>:0feea9fc <NUM>:001f65d8,1
+496,<NUM>:00378d18 <NUM>:014a87f8 <NUM>:09048d10 <NUM>:<NUM>,1
+497,<NUM>:014a8a58 <NUM>:014a8990 <NUM>:014a88c8 <NUM>:0180e4a0,1
+498,<NUM>:001fdc08 <NUM>:1eeeeeee <NUM>:000167b5 <NUM>:0fee0a44,1
+499,<NUM>:000002a6 <NUM>:0fee0710 <NUM>:08f6a570 <NUM>:014a7df0,1
+500,<NUM>:0180c6f0 <NUM>:0033b2a0 <NUM>:0180e430 <NUM>:09048e30,1
+501,<NUM>:014a87b0 <NUM>:08f6a570 <NUM>:08f806f0 <NUM>:09048cf0,1
+502,<NUM>:011e9688 <NUM>:011e95c0 <NUM>:011e94f8 <NUM>:00148f9c,1
+503,<NUM>:011e88c0 <NUM>:1eeeeeee <NUM>:00019cfe <NUM>:0fee0f1c,1
+504,<NUM>:014f4730 <NUM>:0033b2a0 <NUM>:0127ef70 <NUM>:090945f0,1
+505,<NUM>:011e9430 <NUM>:<NUM> <NUM>:09088df0 <NUM>:090944f0,1
+506,<NUM>:0134d370 <NUM>:1eeeeeee <NUM>:00003c8a <NUM>:0fee0a30,1
+507,<NUM>:00f9c330 <NUM>:0033b2a0 <NUM>:00f9a930 <NUM>:09066b70,1
+509,pro,1
+510,program,1
+511,<NUM>:<NUM> <NUM>:000c8590 <NUM>:000c8580 <NUM>:000c9478,1
+512,<NUM>:000c9478 <NUM>:000002f0 <NUM>:000d0000 <NUM>:000d0078,1
+513,<NUM>:1fefff50 <NUM>:<NUM> <NUM>:1fefff70 <NUM>:004ad960,1
+514,lr:0001e620 cr:200044e2 xer:<NUM> ctr:002582cc,1
+515,<NUM>:000196bd <NUM>:0fea05f0 <NUM>:1eeeeeee <NUM>:09088f00,1
+516,<NUM>:<NUM> <NUM>:09052a80 <NUM>:09092f40 <NUM>:0033c9a0,1
+517,<NUM>:010afa50 <NUM>:1eeeeeee <NUM>:0000bf5c <NUM>:0fee17b8,1
+518,<NUM>:01007dd0 <NUM>:1eeeeeee <NUM>:0000beca <NUM>:0fee1394,1
+519,<NUM>:000000d6 <NUM>:000000e9 <NUM>:000000ea <NUM>:0fea0700,1
+520,<NUM>:000000a2 <NUM>:000000a2 <NUM>:000000a3 <NUM>:0fea0700,1
+521,<NUM>:000000bc <NUM>:0fee0700 <NUM>:09052a80 <NUM>:010af8c0,1
+522,<NUM>:<NUM> <NUM>:0fee0700 <NUM>:0fea86f8 <NUM>:000011f0,1
+523,<NUM>:013f3340 <NUM>:0033c9a0 <NUM>:bff341a9 <NUM>:09092f40,1
+524,<NUM>:0fee06ec <NUM>:0000003f <NUM>:<NUM> <NUM>:00e5d280,1
+525,<NUM>:010b1600 <NUM>:09052a80 <NUM>:09088f00 <NUM>:000865b0,1
+526,<NUM>:<NUM> <NUM>:0026f530 <NUM>:002735f8 <NUM>:000c65b0,1
+527,<NUM>:0feeaa04 <NUM>:001f7834 <NUM>:008c30e0 <NUM>:<NUM>,1
+528,<NUM>:001f7926 <NUM>:<NUM> <NUM>:008868a0 <NUM>:4c000405,1
+529,<NUM>:0a92fef8 <NUM>:0a9362e8 <NUM>:0eac76d8 <NUM>:0eac2888,1
+530,<NUM>:0eaca548 <NUM>:000003e2 <NUM>:0eac8640 <NUM>:0eac0980,1
+531,<NUM>:000007e0 <NUM>:03636b88 <NUM>:<NUM> <NUM>:0fee9250,1
+532,<NUM>:00b7d6a0 <NUM>:00bb24e0 <NUM>:00b476a0 <NUM>:00bb24e0,1
+533,<NUM>:00ba16e0 <NUM>:017939c0 <NUM>:0160b2c0 <NUM>:0178f7c0,1
+534,<NUM>:<NUM> <NUM>:00b7e6c0 <NUM>:00bb3500 <NUM>:fffffff0,1
+535,<NUM>:00bb36e0 <NUM>:0178b5c0 <NUM>:017831c0 <NUM>:0177efc0,1
+536,"Error getting detailed hw info for node, caught java.io.IOException: Problems with the chip, clear all resets",1
+540,<NUM>:00807c00 <NUM>:00807c08 <NUM>:<NUM> <NUM>:fffffffc,1
+541,<NUM>:010fd5bc <NUM>:<NUM> <NUM>:1fe888d0 <NUM>:1fe888c0,1
+542,<NUM>:00000c60 <NUM>:0fee8a20 <NUM>:1eeeeeee <NUM>:03a498c0,1
+543,<NUM>:03a48c60 <NUM>:03a8db20 <NUM>:03a44220 <NUM>:03a8db20,1
+544,<NUM>:03a890e0 <NUM>:07a8db20 <NUM>:<NUM> <NUM>:07a60520,1
+545,<NUM>:03a8e780 <NUM>:07a32f20 <NUM>:079d8320 <NUM>:079aad20,1
+548,"ddr: redundant bit steering failed, sequencer timeout",1
+549,<NUM>:001f7640 <NUM>:00300c80 <NUM>:00300c90 <NUM>:00300d60,1
+550,<NUM>:011f7f20 <NUM>:001f7f00 <NUM>:1feaa540 <NUM>:1feaa530,1
+551,ddrSize == <NUM>*<NUM>*<NUM> || ddrSize == <NUM>*<NUM>*<NUM>,1
+553,<NUM>:<NUM> <NUM>:0004c5a2 <NUM>:038f9e01 <NUM>:000093ad,1
+554,<NUM>:000558b0 <NUM>:1eeeeeee <NUM>:01d78220 <NUM>:000fffc0,1
+555,<NUM>:03f2f208 <NUM>:03f2ed90 <NUM>:03f2f268 <NUM>:03f2edf0,1
+556,<NUM>:04d80980 <NUM>:04d80920 <NUM>:04d80e00 <NUM>:04d80da0,1
+557,<NUM>:04d80678 <NUM>:1eeeeeee <NUM>:03f2ea80 <NUM>:03f2e600,1
+558,<NUM>:000004e8 <NUM>:04d80918 <NUM>:04d80978 <NUM>:04d80d98,1
+559,<NUM>:04d80df8 <NUM>:03f2e900 <NUM>:03f2ed20 <NUM>:03f2e8a0,1
+560,<NUM>:0000000c <NUM>:000000c0 <NUM>:03f2e5a0 <NUM>:1f7e9dd0,1
+561,<NUM>:<NUM> <NUM>:01003ec0 <NUM>:08f6c860 <NUM>:0fea0520,1
+563,<NUM>:<NUM> <NUM>:0fee06f0 <NUM>:08f6c840 <NUM>:00f4eaf0,1
+564,<NUM>:01003df0 <NUM>:003682a0 <NUM>:00f71030 <NUM>:08f7a800,1
+565,<NUM>:00f4ddf0 <NUM>:08f6c840 <NUM>:<NUM> <NUM>:00f4eb80,1
+566,<NUM>:000000be <NUM>:0bda6f60 <NUM>:1eeeeeee <NUM>:0bf0005f,1
+567,<NUM>:004791c4 <NUM>:<NUM> <NUM>:00e6ee10 <NUM>:0061e5b0,1
+568,<NUM>:000002f8 <NUM>:000000be <NUM>:fff5f8f8 <NUM>:b1141000,1
+569,<NUM>:00e6ee10 <NUM>:00e6e480 <NUM>:<NUM> <NUM>:00005b46,1
+570,<NUM>:00e6f630 <NUM>:0cd67b50 <NUM>:03a182f0 <NUM>:000000f0,1
+571,<NUM>:<NUM> <NUM>:0bda71a0 <NUM>:0cf13630 <NUM>:0bda71a8,1
+572,<NUM>:00e6e8e0 <NUM>:<NUM> <NUM>:000002d0 <NUM>:0bda71a0,1
+573,<NUM>:0016b348 <NUM>:0fee9f20 <NUM>:1eeeeeee <NUM>:009f3360,1
+574,<NUM>:0024710c <NUM>:1eeeeeee <NUM>:00000e38 <NUM>:00038e00,1
+575,<NUM>:003b6ea0 <NUM>:0fea0540 <NUM>:1eeeeeee <NUM>:010ee8a0,1
+576,<NUM>:003b6f38 <NUM>:00ff1768 <NUM>:08ee7e30 <NUM>:<NUM>,1
+577,<NUM>:00ff19c8 <NUM>:00ff1900 <NUM>:00ff1838 <NUM>:0014a8f4,1
+578,<NUM>:ffff3b5a <NUM>:1eeeeeee <NUM>:00004b6a <NUM>:0fee0bf0,1
+579,<NUM>:0000002f <NUM>:0fee06f0 <NUM>:08efcd90 <NUM>:00ff3120,1
+580,<NUM>:<NUM> <NUM>:003682a0 <NUM>:010ee8a0 <NUM>:08ee7dd0,1
+581,<NUM>:00ff1720 <NUM>:08efcd90 <NUM>:08efb550 <NUM>:08ee7e10,1
+582,<NUM>:00192a24 <NUM>:0fe69fc0 <NUM>:1eeeeeee <NUM>:00f88210,1
+583,<NUM>:09a6dfe8 <NUM>:09bcc138 <NUM>:09f0b638 <NUM>:09f0d5a8,1
+584,<NUM>:003c79b0 <NUM>:09786d40 <NUM>:<NUM> <NUM>:0016ae7c,1
+586,<NUM>:000099c8 <NUM>:<NUM> <NUM>:00084fc0 <NUM>:00084fb0,1
+587,<NUM>:00084fa0 <NUM>:1eeeeeee <NUM>:1f0995a0 <NUM>:004c2450,1
+588,<NUM>:c2a385eb <NUM>:c2a67df3 <NUM>:c2a9cc0d <NUM>:c2ad4d2b,1
+589,<NUM>:ffffffc0 <NUM>:<NUM> <NUM>:ffffffff <NUM>:00146df4,1
+590,<NUM>:002580c0 <NUM>:1eeeeeee <NUM>:00036f34 <NUM>:0fee0fbc,1
+591,<NUM>:01cdf820 <NUM>:01cde9e0 <NUM>:027d6500 <NUM>:<NUM>,1
+592,<NUM>:09f913d0 <NUM>:09ff3c50 <NUM>:09ff3cd0 <NUM>:09f91410,1
+593,lr:00146ef4 cr:4a404244 xer:<NUM> ctr:00146df4,1
+594,<NUM>:00002a58 <NUM>:0fee9ae0 <NUM>:1eeeeeee <NUM>:00d58078,1
+595,<NUM>:8000054b <NUM>:001d7050 <NUM>:00d3f6c0 <NUM>:001d0000,1
+596,<NUM>:<NUM> <NUM>:001d8660 <NUM>:7ff310ca <NUM>:001db728,1
+597,<NUM>:00b10758 <NUM>:00b10378 <NUM>:00b101d0 <NUM>:<NUM>,1
+600,<NUM>:0000001a <NUM>:0fee9b20 <NUM>:1eeeeeee <NUM>:0000001b,1
+601,<NUM>:3ff00000 <NUM>:0fee9af0 <NUM>:1eeeeeee <NUM>:3ff00000,1
+602,<NUM>:<NUM> <NUM>:3ffd8b18 <NUM>:e76566b9 <NUM>:3ffd8b18,1
+603,<NUM>:e76566b9 <NUM>:001d8640 <NUM>:7ffd8b18 <NUM>:001dbc40,1
+604,<NUM>:<NUM> <NUM>:00fa4710 <NUM>:00aa3490 <NUM>:00aa3f90,1
+605,<NUM>:00000cc8 <NUM>:1feaa2a0 <NUM>:1eeeeeee <NUM>:0000018b,1
+606,<NUM>:018bcb08 <NUM>:018b8b08 <NUM>:0150b738 <NUM>:018b0b38,1
+607,<NUM>:018bcb38 <NUM>:<NUM> <NUM>:015011c0 <NUM>:0595b4a0,1
+608,<NUM>:0596b4a0 <NUM>:1eeeeeee <NUM>:0598b4a0 <NUM>:059841d8,1
+609,<NUM>:059e4e60 <NUM>:014ecaf8 <NUM>:00009c40 <NUM>:002d8a78,1
+610,<NUM>:0556f1f0 <NUM>:02fa98ac <NUM>:059d4e60 <NUM>:059c2158,1
+611,<NUM>:059ae8d8 <NUM>:0597db98 <NUM>:05964e60 <NUM>:05984e60,1
+612,<NUM>:<NUM> <NUM>:0ae672c0 <NUM>:0006d240 <NUM>:00001b4a,1
+613,<NUM>:0b252b10 <NUM>:0029bdd0 <NUM>:00f6b300 <NUM>:00f6b290,1
+614,<NUM>:0000001d <NUM>:0fee9ac0 <NUM>:1eeeeeee <NUM>:00aa6e30,1
+615,<NUM>:<NUM> <NUM>:0000001c <NUM>:00ea3b20 <NUM>:001d0000,1
+616,<NUM>:<NUM> <NUM>:001d8680 <NUM>:800d2fd0 <NUM>:001db450,1
+617,<NUM>:<NUM> <NUM>:001d6f20 <NUM>:00aa3260 <NUM>:00aa3580,1
+618,<NUM>:00241bc0 <NUM>:b1140000 <NUM>:fff81b00 <NUM>:b1140000,1
+621,<NUM>:0014d50c <NUM>:0fee9a60 <NUM>:1eeeeeee <NUM>:00231c68,1
+622,<NUM>:0000b6ac <NUM>:<NUM> <NUM>:00231c68 <NUM>:4c00010d,1
+624,<NUM>:003b7760 <NUM>:003b0000 <NUM>:ffffffe8 <NUM>:<NUM>,1
+625,<NUM>:003b7740 <NUM>:003b7800 <NUM>:000000f3 <NUM>:<NUM>,1
+626,<NUM>:<NUM> <NUM>:090d22d0 <NUM>:0911d3d0 <NUM>:0916b110,1
+627,<NUM>:afffffff <NUM>:0fee9630 <NUM>:1eeeeeee <NUM>:b1145000,1
+628,<NUM>:<NUM> <NUM>:000000e0 <NUM>:00002b20 <NUM>:012c19c0,1
+629,<NUM>:0039a65c <NUM>:<NUM> <NUM>:b1145000 <NUM>:003986f0,1
+631,<NUM>:090a5e00 <NUM>:09022c00 <NUM>:<NUM> <NUM>:000020c9,1
+632,<NUM>:000028c8 <NUM>:000007d2 <NUM>:<NUM> <NUM>:0021fa20,1
+634,<NUM>:<NUM> <NUM>:0029b6b0 <NUM>:00e9a7a0 <NUM>:00e9a730,1
+635,<NUM>:<NUM> <NUM>:021bf5b8 <NUM>:021b75b8 <NUM>:01cbad08,1
+636,<NUM>:07243b28 <NUM>:021b8508 <NUM>:021c0508 <NUM>:01cb85b8,1
+637,<NUM>:074f1b28 <NUM>:1eeeeeee <NUM>:00000a63 <NUM>:000001f2,1
+638,<NUM>:07511b28 <NUM>:0750a860 <NUM>:074e1b28 <NUM>:01caf580,1
+639,<NUM>:<NUM> <NUM>:066add90 <NUM>:061add88 <NUM>:ffff63c8,1
+640,<NUM>:06fc2ba0 <NUM>:03fe032c <NUM>:074dc810 <NUM>:07e5c53c,1
+641,<NUM>:0756c810 <NUM>:0755c810 <NUM>:0750c810 <NUM>:00a6c9f0,1
+646,<NUM>:01d4fa60 <NUM>:0fea0530 <NUM>:1eeeeeee <NUM>:024fffd0,1
+647,<NUM>:0033d880 <NUM>:01d4f430 <NUM>:0a00c6c0 <NUM>:024fffc0,1
+648,<NUM>:<NUM> <NUM>:0a00c6c0 <NUM>:0a00c6c8 <NUM>:0a00c6d0,1
+649,<NUM>:0fea0580 <NUM>:01d4f5b0 <NUM>:01d4f770 <NUM>:01d4f930,1
+650,<NUM>:01d4fae0 <NUM>:09dd6e60 <NUM>:09fc7560 <NUM>:0a00c6a0,1
+652,<NUM>:0000023e <NUM>:0022536c <NUM>:0a0c8ea0 <NUM>:<NUM>,1
+653,<NUM>:01bb0500 <NUM>:00368a80 <NUM>:01fd0900 <NUM>:0a1438a0,1
+654,<NUM>:01575fc0 <NUM>:0a0c8ea0 <NUM>:<NUM> <NUM>:015766d0,1
+656,<NUM>:0000002c <NUM>:<NUM> <NUM>:009c94f0 <NUM>:0fe9fb40,1
+657,<NUM>:00247e20 <NUM>:1eeeeeee <NUM>:00034a8d <NUM>:0fee0a34,1
+658,<NUM>:0000002a <NUM>:0000002a <NUM>:0000002b <NUM>:0fea0700,1
+660,<NUM>:00002c18 <NUM>:000247e2 <NUM>:00000eaa <NUM>:000247b4,1
+661,<NUM>:00003aa8 <NUM>:0a025dcc <NUM>:0a025dc4 <NUM>:0a025dc8,1
+663,<NUM>:0022533c <NUM>:09b191b8 <NUM>:00e93868 <NUM>:<NUM>,1
+664,<NUM>:000007c6 <NUM>:000a0c00 <NUM>:0000b2ac <NUM>:0915d5ac,1
+665,<NUM>:0fea04c8 <NUM>:00368af0 <NUM>:0fea04d0 <NUM>:0036a3a0,1
+666,<NUM>:013e8c20 <NUM>:1eeeeeee <NUM>:0001b7dc <NUM>:0fee0840,1
+667,<NUM>:013dc480 <NUM>:00368a80 <NUM>:013dc7c0 <NUM>:0a133fe0,1
+670,<NUM>:<NUM> <NUM>:09b330e0 <NUM>:001470c0 <NUM>:000051c4,1
+671,<NUM>:000059c3 <NUM>:000008e8 <NUM>:0000089e <NUM>:0021fa20,1
+672,<NUM>:0912f6d0 <NUM>:0029b6b0 <NUM>:00eb3e40 <NUM>:00eb3dd0,1
+673,<NUM>:0a43b1f0 <NUM>:0fee9f60 <NUM>:1eeeeeee <NUM>:b1145000,1
+674,<NUM>:08df35a0 <NUM>:0a24a4c0 <NUM>:0a24a4d0 <NUM>:0a24a520,1
+675,<NUM>:<NUM> <NUM>:afffffff <NUM>:00001e10 <NUM>:0a2486b0,1
+676,<NUM>:0021e750 <NUM>:0021e744 <NUM>:0021e738 <NUM>:<NUM>,1
+677,<NUM>:00e00660 <NUM>:00dc4aa0 <NUM>:<NUM> <NUM>:0feea0a0,1
+678,<NUM>:003ba04c <NUM>:0043a8e0 <NUM>:b1145000 <NUM>:08df3480,1
+687,<NUM>:<NUM> <NUM>:0bfea6c0 <NUM>:0bfea4c0 <NUM>:0bfa19c0,1
+688,<NUM>:000001b2 <NUM>:0a5e3800 <NUM>:000001b2 <NUM>:<NUM>,1
+742,<NUM>:0000000c <NUM>:0fe9fa20 <NUM>:1eeeeeee <NUM>:000000c0,1
+743,<NUM>:0fe9fa40 <NUM>:1eeeeeee <NUM>:094231c0 <NUM>:800000c0,1
+744,<NUM>:0962a620 <NUM>:ffffffff <NUM>:<NUM> <NUM>:3800000c,1
+745,<NUM>:8962a6e0 <NUM>:0fee15f4 <NUM>:000002d0 <NUM>:00545a20,1
+746,<NUM>:0fee06f4 <NUM>:<NUM> <NUM>:0fea07f0 <NUM>:000c65b0,1
+747,<NUM>:0000002f <NUM>:00085fd0 <NUM>:1eeeeeee <NUM>:ffffffff,1
+748,<NUM>:00fd1f80 <NUM>:<NUM> <NUM>:0003a045 <NUM>:0fee0ac0,1
+749,<NUM>:000003df <NUM>:0022536c <NUM>:0fee0700 <NUM>:0fea86f8,1
+750,<NUM>:00002d38 <NUM>:<NUM> <NUM>:000865b0 <NUM>:00089cd0,1
+751,<NUM>:00553df0 <NUM>:002a0000 <NUM>:<NUM> <NUM>:000865b0,1
+753,monitor caught java.lang.IllegalStateException: while executing CONTROL Operation caught java.io.EOFException and is stopping,1
+769,<NUM>:01bb81c8 <NUM>:1eeeeeee <NUM>:0000fff3 <NUM>:0fee1024,1
+770,<NUM>:0000012a <NUM>:0022536c <NUM>:0a175ec0 <NUM>:01bb80c0,1
+771,<NUM>:01e73000 <NUM>:00368a80 <NUM>:01c4dc00 <NUM>:0a1ab840,1
+772,<NUM>:000017e7 <NUM>:0afdb950 <NUM>:<NUM> <NUM>:000015e7,1
+773,<NUM>:00001de7 <NUM>:00000be2 <NUM>:000008e6 <NUM>:0021fa20,1
+774,<NUM>:0b8d2510 <NUM>:0029b6b0 <NUM>:0189a800 <NUM>:0189a790,1
+775,<NUM>:01f18060 <NUM>:1eeeeeee <NUM>:0000cccd <NUM>:0fee091c,1
+776,<NUM>:0000001b <NUM>:0000002e <NUM>:0000002f <NUM>:0fea0700,1
+777,<NUM>:000003b6 <NUM>:0022536c <NUM>:0a363e60 <NUM>:01f17f00,1
+778,<NUM>:01f29340 <NUM>:00368a80 <NUM>:01f28980 <NUM>:0a362ae0,1
+779,<NUM>:01b1cd90 <NUM>:1eeeeeee <NUM>:0000676f <NUM>:0fee10c4,1
+780,<NUM>:0000007d <NUM>:000000e2 <NUM>:000000e3 <NUM>:0fea0700,1
+781,<NUM>:000000eb <NUM>:<NUM> <NUM>:09b23610 <NUM>:01b1cca0,1
+782,<NUM>:01e14120 <NUM>:0036a010 <NUM>:01d7b860 <NUM>:09b5dc90,1
+783,<NUM>:01b1b920 <NUM>:09b23610 <NUM>:<NUM> <NUM>:003b8cb0,1
+784,lr:0014b4f4 cr:2a404828 xer:<NUM> ctr:0014b34c,1
+785,<NUM>:0016af30 <NUM>:0feea5e0 <NUM>:1eeeeeee <NUM>:097b2d30,1
+786,<NUM>:09a0a578 <NUM>:0a04b7c8 <NUM>:0a047ba8 <NUM>:0a0600a8,1
+787,<NUM>:0a041688 <NUM>:<NUM> <NUM>:003b8f38 <NUM>:0feea6d8,1
+788,<NUM>:0feea670 <NUM>:<NUM> <NUM>:0000e8b0 <NUM>:097b2d30,1
+794,fpr14=<HEX> <NUM> f206dd8f c032ba03,1
+795,fpr15=<HEX> c039e57f 49a050a3 c0472313,1
+796,fpr16=<HEX> c0339d46 f4d3334d c0336cf0,1
+797,fpr17=<HEX> c03f1ed2 b368f5a1 4030cbea,1
+798,fpr18=<HEX> c017d546 a7aba2ea <NUM>,1
+799,fpr19=<HEX> 3fe99f11 2c01fb9a c036f393,1
+800,fpr20=<HEX> c015af9e 66894b45 <NUM>,1
+801,fpr21=<HEX> 4034f4b3 0b0773fd c0243fac,1
+802,fpr22=<HEX> 4031c448 0930136e bfa9e110,1
+803,fpr23=<HEX> <NUM> fe877a91 c026b8ec,1
+804,fpr24=<HEX> 4031fc2a 5c507b46 c047a376,1
+805,fpr25=<HEX> 402907c2 99bd0882 c0354a91,1
+806,fpr26=<HEX> 400e19be 30f2742d 4025d58f,1
+807,fpr27=<HEX> c04a0154 84c3abc2 403e4042,1
+808,fpr28=<HEX> c028dd73 9c2f1236 bff963ea,1
+809,fpr29=<HEX> 403eb4f0 f6b83afa 400a310e,1
+810,fpr30=<HEX> 403d017a 847b4c03 c02aa133,1
+820,fpr5=<HEX> 40465fd1 28ec6124 3fd15277,1
+821,fpr6=<HEX> 4050ed36 798582f4 bf92e6d9,1
+822,fpr7=<HEX> 400c9dd0 c245a32f c070b279,1
+823,fpr8=<HEX> bf93c286 e063712e 3fc004d2,1
+826,fpr12=<HEX> c08f58dd b022b757 3fc7afbd,1
+827,fpr13=<HEX> 08f07178 8aa2d785 bf836735,1
+838,fpr5=<HEX> c0252d92 dc69a17b 3fa38ba0,1
+839,fpr6=<HEX> 401eddf7 ae4ee1be bfaf15cf,1
+840,fpr7=<HEX> bfe0ae17 d4864bce c073268b,1
+841,fpr8=<HEX> bff1b01d 399b8aa9 3f961734,1
+843,fpr13=<HEX> 08f01338 a05ee3ee bf99fa89,1
+848,fpr12=<HEX> c07a533b 5c8d52fd 3b448d34,1
+850,fpr5=<HEX> c041d767 98ccf536 3fd1ec70,1
+851,fpr6=<HEX> 402e4ca6 d06a9c52 bfb51f5e,1
+852,fpr7=<HEX> 4006d1dc 4159854d c07033f7,1
+853,fpr8=<HEX> bffe7d56 d3a1c84c 3fbd6d43,1
+855,fpr13=<HEX> 0600c742 194784d2 bfa4a99d,1
+857,fpr5=<HEX> c0400eed 5069bc5b 3fd16986,1
+858,fpr6=<HEX> c0270fba 667a10b9 bfb879ba,1
+859,fpr7=<HEX> 3fe38584 9bbab824 c0713f53,1
+860,fpr8=<HEX> bff1ab84 43957dee 3fbbe027,1
+861,fpr12=<HEX> c09099f7 f4afcb3f 3fc48629,1
+865,fpr6=<HEX> c048e028 7ad46c19 bfc0e6fa,1
+866,fpr7=<HEX> bff1d32e 1623e4b0 c0708b4d,1
+867,fpr8=<HEX> 3fb7c30c 0a92e01c 3fb0b354,1
+868,fpr12=<HEX> 408c4060 a69e902e 3fcb38fd,1
+871,fpr5=<HEX> 3faf2d97 e4f577ad 3fdcc0ca,1
+872,fpr6=<HEX> bf52895d df8d76aa 3f928227,1
+873,fpr7=<HEX> 3f62ea8c 1cc24a7c c0706e16,1
+874,fpr8=<HEX> bff4781b eca2b489 3fc2b54d,1
+875,fpr12=<HEX> 408e2ee4 94608dcf 3fa438c4,1
+877,fpr5=<HEX> c02c2f8c 1c22e9ce bf732a29,1
+878,fpr6=<HEX> 404f5793 594d4931 bf8ea01b,1
+879,fpr7=<HEX> bfe0bbc0 6fc1328a c0255f17,1
+880,fpr8=<HEX> 3ff0e303 006296a7 bf75cb0b,1
+881,fpr13=<HEX> 08ea4ee8 1174aee6 3f5a3b49,1
+883,fpr5=<HEX> c01fbab1 72ffae7b 3f6276d1,1
+884,fpr6=<HEX> c028c3ec 7787f21a bf687c08,1
+885,fpr7=<HEX> bfe2e13e 6723211a c025f045,1
+886,fpr8=<HEX> c0009a39 002233d1 3f5c7ae7,1
+901,fpr0=<HEX> 7ffff620 3000b810 0ff71674,1
+903,fpr3=<HEX> 7ffff680 3000b4f8 0ff66adc,1
+904,fpr4=<HEX> 0000001a 0002d000 0fd6a8a0,1
+905,fpr6=<HEX> 100cd1f8 0ff66a94 7ffff5f0,1
+906,fpr7=<HEX> 0ffb3160 0ff676b8 7ffff570,1
+908,fpr10=<HEX> 0ffb3160 0ff67564 7ffff590,1
+909,fpr11=<HEX> 7ffff5d0 0ff674f0 7ffff5b0,1
+910,fpr12=<HEX> 7ffff590 0ff00940 0ffc5cc8,1
+911,fpr2=<HEX> bfdab5ea f57d3fc0 bff983e7,1
+912,fpr3=<HEX> c011219b 299ec4c5 bff81ed8,1
+913,fpr4=<HEX> bfed0fde 9d1bbc14 3fe7397f,1
+914,fpr5=<HEX> 3fdc6564 131c98ab bfec670f,1
+915,fpr6=<HEX> 3ff0cd25 c73b917d c00e173d,1
+916,fpr7=<HEX> c010cb2d 4a8d6dd5 c0032aec,1
+917,fpr9=<HEX> 4011f6fa bc21a47f bfec1331,1
+918,fpr10=<HEX> 4006d4e7 2985ff69 4004af29,1
+919,fpr11=<HEX> bff675e4 4a3f4c02 4010e161,1
+920,fpr12=<HEX> bfe64237 ef5ae7a2 bffee1ae,1
+921,fpr14=<HEX> 4010aaba 98dc1a71 40321afc,1
+922,fpr15=<HEX> bff434ab 02c6bc5e c00d254b,1
+923,fpr16=<HEX> 3ffd3453 71e8d5cb c021177e,1
+924,fpr17=<HEX> c00f074c 767c4303 402b07a4,1
+925,fpr18=<HEX> c0243a30 534e39ab c012546c,1
+926,fpr19=<HEX> bff19563 18fb6c17 3ff8ddaf,1
+927,fpr20=<HEX> c00c51ea 1a28d8a0 c01b7a04,1
+928,fpr21=<HEX> 4000c7d7 49d67fe2 c0055ebf,1
+929,fpr22=<HEX> bff940d7 632f9637 4007c039,1
+930,fpr23=<HEX> bfea213f 0fdbbf61 bffcbf8a,1
+931,fpr24=<HEX> c01b330e ff88bf26 4019e2c6,1
+932,fpr25=<HEX> bff2dec1 6e8b6df5 c00b111b,1
+933,fpr26=<HEX> 40229ff9 c25641f4 <NUM>,1
+934,fpr27=<HEX> 3ff960a9 5da4ea47 4020b0c6,1
+935,fpr28=<HEX> c0102368 f342ccd5 c020dfcf,1
+936,fpr29=<HEX> 40148be6 1ac3b737 402538d8,1
+937,fpr30=<HEX> bfff7911 7629b09f c004556a,1
+942,fpr1=<HEX> 0000aa06 <NUM> 0342e6f0,1
+944,fpr3=<HEX> 3fe33333 <NUM> 3fe33333,1
+945,fpr6=<HEX> c007d3cb 3e5753a1 c007d3cb,1
+949,instruction TLB error interrupt,1
+951,fpr0=<HEX> bfb0a518 a9aa63ac bfc740f6,1
+952,fpr1=<HEX> bfbaf6fe b59cf788 bfc09d6c,1
+953,fpr2=<HEX> bfcb272d e3cdf295 3fcab7f6,1
+954,fpr3=<HEX> bfa0c49c 9991a9e0 3fc5695e,1
+955,fpr4=<HEX> 3fd8426b 977893e5 3fba466d,1
+956,fpr5=<HEX> 3fe13b82 93c3f2c1 3fbcbeb6,1
+957,fpr6=<HEX> 3fd03ed8 46d01014 bfc80ca1,1
+958,fpr7=<HEX> bfb74002 3710328b bfcb7ed6,1
+959,fpr8=<HEX> c0262820 2caf34ac c01b0573,1
+960,fpr10=<HEX> c01cdf54 343c21a0 bfcefc09,1
+961,fpr11=<HEX> c031a8d1 61672fb5 c0322a53,1
+962,fpr13=<HEX> 40250b22 9c0f76af 40218bdb,1
+963,fpr14=<HEX> bff6fdf9 665dcd85 bffc2f3a,1
+964,fpr15=<HEX> 4017ab30 de2b215b 402defe6,1
+965,fpr16=<HEX> 4021f361 4a4cf3ec 4016ad57,1
+966,fpr17=<HEX> c014873d 8aef55ff c027ac72,1
+967,fpr18=<HEX> c01bc613 ee00caaa 3ff73af6,1
+968,fpr19=<HEX> 4013a210 dfa708d6 c032176d,1
+969,fpr20=<HEX> <NUM> a82b8ace 4015122e,1
+970,fpr21=<HEX> 4004d51e 9c5139cd c0261f66,1
+971,fpr22=<HEX> c01d47fb 83d918e1 402309b8,1
+972,fpr23=<HEX> c0061a9c c2f8a41a c008d371,1
+973,fpr24=<HEX> 4012c016 8c8da6e4 4019dcc5,1
+974,fpr25=<HEX> bfc22b5d 07cbfb97 c023a3bc,1
+975,fpr26=<HEX> c016ecfe 225d3696 402e6ee0,1
+976,fpr27=<HEX> 3ff925d0 5f32e549 c000af8c,1
+977,fpr28=<HEX> 402752a9 4879f9cc 4013ec5c,1
+978,fpr29=<HEX> 3fdf36fa 659f7cfe <NUM>,1
+980,fpr31=<HEX> c008806c e06ca8f9 c02f96a0,1
+981,fpr1=<HEX> 3fd4fef8 8e61c0de bfeb7ad4,1
+982,fpr2=<HEX> 3ff0fbd9 4c14decd bfeb7b2e,1
+983,fpr3=<HEX> bfd4d41e 0882e006 bfd4d50f,1
+984,fpr4=<HEX> bfe3cfc7 9b8fa1d0 bfe3cf99,1
+985,fpr5=<HEX> 3fe3cf2b 4c96bfaa 3f06e1a5,1
+986,fpr6=<HEX> 3ff006ec 1e52ceb1 bff006d9,1
+987,fpr7=<HEX> bdd567fe c4b827fb 3df5dd71,1
+988,fpr8=<HEX> 3df764ed 3dc40043 3df885ce,1
+989,fpr9=<HEX> bdecab74 fd2656c6 3df3ddff,1
+990,fpr10=<HEX> bde0e370 1f19656a 3e014040,1
+991,fpr11=<HEX> 3e02751d e8e91307 3e035909,1
+992,fpr12=<HEX> bdf69e9c bd76be8c 3dff5972,1
+993,fpr13=<HEX> bf106090 49cff16a 3f0a8264,1
+994,fpr14=<HEX> 3f0a7e2e 8cd6e69b bef44493,1
+995,fpr15=<HEX> bef438e3 cee686d4 3f0a805e,1
+996,fpr16=<HEX> 3f0a8231 3d4cc357 3f0a8020,1
+997,fpr17=<HEX> bef44517 a3a961c9 3f0a7e2b,1
+998,fpr18=<HEX> bef4396c d5790b0e bf106097,1
+999,fpr19=<HEX> 3e3e02f8 4e0ebb83 3e468e58,1
+1000,fpr20=<HEX> be43c53c 9b194704 be3beda6,1
+1001,fpr21=<HEX> 3e0fde1c 660fee85 be494bcf,1
+1002,fpr22=<HEX> 3e3ddd71 e70b65ae 3e460d37,1
+1003,fpr23=<HEX> be43bc84 bd5ac63d be3ba3ec,1
+1004,fpr24=<HEX> 3e164570 9b11c7cc be48368d,1
+1005,fpr25=<HEX> bed648f8 b8089fb0 3edb8e89,1
+1006,fpr26=<HEX> 3ec10355 044a0507 bed64e42,1
+1007,fpr27=<HEX> 3ec1002d fea4549a 3edb858b,1
+1008,fpr28=<HEX> 3edb905e 1a50628e 3edb81bd,1
+1009,fpr29=<HEX> bed65055 9ec00cf7 3ec10067,1
+1010,fpr30=<HEX> 3ec11f84 d6dbe0ae bed64319,1
+1013,fpr1=<HEX> 3fd2b2fb 5573f0e0 bcd2d127,1
+1014,fpr2=<HEX> 3ca19d8b d3d85973 4007df0e,1
+1015,fpr3=<HEX> 3ffb6183 d3d8596f 4007df0e,1
+1016,fpr4=<HEX> 3fe2b2e9 6622619a bcf2b08f,1
+1017,fpr5=<HEX> 3ffb6183 cc79128b 3cfecf86,1
+1018,fpr6=<HEX> 40076db7 457d611f 3d01021d,1
+1020,fpr8=<HEX> 3ffb6183 c4ac2530 bcda6879,1
+1021,fpr9=<HEX> 40076db7 a7349330 3ce586f1,1
+1022,fpr10=<HEX> 3ffb6183 cc44c335 bce5611e,1
+1023,fpr11=<HEX> 3fd2b2fb f2250422 3fd2b2fb,1
+1024,fpr12=<HEX> 3ffb6183 8e7d21fd 3ffb6183,1
+1025,fpr13=<HEX> bf003602 e8ef3019 bf003602,1
+1027,fpr22=<HEX> bff00000 <NUM> bff00000,1
+1028,fpr24=<HEX> bff00000 5b487c24 3f827da8,1
+1029,fpr25=<HEX> 3ff00000 696d6573 6c652074,1
+1030,fpr0=<HEX> 3fefffff fffffe7a 3fefffff,1
+1032,fpr4=<HEX> bf67d3cb fffffe51 3f4fffff,1
+1033,fpr8=<HEX> bf67d3cb 007f850f 3d05f9cf,1
+1034,fpr9=<HEX> 408fffff b4e362e2 3cf17e94,1
+1035,fpr10=<HEX> 3c4bb730 3e575172 c007d3cb,1
+1037,fpr12=<HEX> 3c498626 3e575151 c007d3cb,1
+1038,fpr13=<HEX> 3924ec31 88881e97 <NUM>,1
+1039,fpr15=<HEX> bc4f7014 000000bc 3ff00000,1
+1040,fpr17=<HEX> bc57872f d1030d25 3fbca20d,1
+1041,fpr18=<HEX> 408fffff 3e575140 c007d3cb,1
+1042,fpr19=<HEX> bc5955b8 fa73c196 3ce14312,1
+1043,fpr20=<HEX> bc7d4360 89decd90 3cb90ddb,1
+1044,fpr21=<HEX> 3f500000 48ae126b 3d0ad4cc,1
+1045,fpr29=<HEX> 3a127157 72505e30 bcd08103,1
+1046,fpr30=<HEX> 3ce14312 25eab70e 3cd0a179,1
+1047,fpr5=<HEX> 4025a18f a1482c21 3f6ce353,1
+1048,fpr6=<HEX> 402953b1 b72f6516 3f946f0b,1
+1049,fpr7=<HEX> 40113b1d 88d927d4 3fc8881c,1
+1052,fpr12=<HEX> 40286de8 5fbb49ec 3fee65b1,1
+1053,fpr0=<HEX> 0001827f 3f6a8c91 3ec756aa,1
+1054,fpr1=<HEX> 8ff2ff96 d0e7aef3 3eca2702,1
+1055,fpr3=<HEX> 8f2c2960 90140eab 3fa24e17,1
+1057,fpr5=<HEX> 1b9d1880 dfd4314f 3f24878b,1
+1058,fpr7=<HEX> fd937100 fcc3d8f4 <NUM>,1
+1059,fpr9=<HEX> bb8462e0 fcd63593 <NUM>,1
+1060,fpr12=<HEX> 727ebf3e 00010c81 aaecab24,1
+1061,fpr13=<HEX> e00cb387 0001cd23 f8bde000,1
+1064,"rts assertion failed: `vaddr % PAGE_SIZE_1M == <NUM>' in `int initializeAppMemory(int, TLBEntry&, unsigned int, unsigned int)' at mmu.cc:<NUM>",1
+1065,fpr0=<HEX> bfd9119c 0c643dc2 400c7cc8,1
+1066,fpr1=<HEX> 3fe83bcb f6265688 3fd6cb5c,1
+1067,fpr2=<HEX> 3ff2872e f626568a 3fd6cb5c,1
+1068,fpr3=<HEX> 3ff34da9 191b32e7 400c7b99,1
+1070,fpr5=<HEX> 40045d5a 06be1146 3ff482f0,1
+1071,fpr6=<HEX> 40021c6f a8f77056 3ff733af,1
+1072,fpr7=<HEX> bfe5f5c1 8ee86893 3fe7d594,1
+1073,fpr8=<HEX> 4024fd26 de5ba6e6 400b1ea2,1
+1074,fpr9=<HEX> 3fe99e42 8fb815f2 400afc39,1
+1075,fpr12=<HEX> 3f766531 0ea28f87 bf8303c4,1
+1076,fpr13=<HEX> 40238ba4 <NUM> c01df19c,1
+1077,fpr13=<HEX> 060008a5 4ea20105 3fc1d2c5,1
+1078,fpr31=<HEX> <NUM> 28f5c28f 40128f5c,1
+1079,fpr0=<HEX> 0100011f 8cb2b750 4024093f,1
+1080,fpr3=<HEX> 408f4000 3740a5e9 4026f8d5,1
+1081,fpr4=<HEX> 3ff00000 843ea599 3f0804f2,1
+1082,fpr7=<HEX> bfdc2b71 88e368f1 3ef4f8b5,1
+1083,fpr8=<HEX> bfe016b5 8da3311e 3f06d5a7,1
+1084,fpr11=<HEX> bfd80aa1 b64fc1d3 4074e425,1
+1085,fpr13=<HEX> 0000011f 984983e1 c0756f84,1
+1086,fpr1=<HEX> 00759b38 c5b18dbd 3fdd0fef,1
+1087,fpr5=<HEX> 407497d1 7ae147ae 4011ae14,1
+1088,fpr6=<HEX> 3fbdc5fe 6b99523a 3fe93231,1
+1089,fpr7=<HEX> 3fbdb8a5 9885abca beb8e10b,1
+1090,fpr9=<HEX> 40944c74 f69f8e08 3fdffffe,1
+1091,fpr11=<HEX> 4095618c 58ed155e 3e2f742a,1
+1092,fpr13=<HEX> 060006fb 0fdd8d22 3d8357c0,1
+1093,fpr2=<HEX> bfe675e5 b65c522f 40052e40,1
+1094,fpr4=<HEX> bfd7147c 6f2832ff 3fe1a8bc,1
+1095,fpr5=<HEX> 3fe7e35a 243d0164 c0152a1b,1
+1096,fpr6=<HEX> bfe662a7 1129f091 <NUM>,1
+1097,fpr8=<HEX> bfcbd0a0 117324af 3fe184d6,1
+1098,fpr11=<HEX> 3e4363aa 77478fd9 3fe0d90f,1
+1100,fpr5=<HEX> befb1101 ff902ae7 3f439972,1
+1101,fpr6=<HEX> 3f503043 58a9662d 3f2dfdac,1
+1102,fpr11=<HEX> bf114ab6 bfec5137 bee2ba98,1
+1104,fpr5=<HEX> 3fefabb7 84dc4fe1 3f0e019c,1
+1105,fpr6=<HEX> c006dde7 84dc4fe1 3fce019c,1
+1106,fpr8=<HEX> 3fc8b161 b605c900 bf718d1a,1
+1107,fpr9=<HEX> 4000efff 3b301df2 bff30219,1
+1108,fpr13=<HEX> 4000c8d0 128cfca0 3fa0a96f,1
+1109,fpr2=<HEX> 17002a83 78d4fdf3 4043a6e9,1
+1110,fpr4=<HEX> 3fe99999 a0000000 40037e17,1
+1111,fpr5=<HEX> 42c80000 <NUM> 3fd31b6b,1
+1112,fpr8=<HEX> 3ff36523 e0000000 3fba0da6,1
+1113,fpr13=<HEX> 00006a83 29ee437c 3feb932c,1
+1115,fpr2=<HEX> 20001c84 8e38e38e 403b38e3,1
+1116,fpr6=<HEX> 40623f66 <NUM> 3fd80000,1
+1117,fpr13=<HEX> 06001c94 53eb915a 4088ed0d,1
+1118,fpr0=<HEX> 20000b21 040c0000 <NUM>,1
+1119,fpr11=<HEX> 408bead8 b363781c 405246f3,1
+1120,fpr7=<HEX> 42c80000 1dea4cc8 3c5e9184,1
+1121,fpr9=<HEX> 40a4e7cf 800e99b1 3fefcf0c,1
+1122,fpr10=<HEX> 3fe8a2f4 8568391d 3fbbf1b7,1
+1123,fpr13=<HEX> 0000359d f1e75989 3f2c5b7b,1
