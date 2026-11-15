@@ -15,10 +15,10 @@ __pycache__/
 *.token
 
 # --- Surowe dane (duże; HDFS.log ma 1.5 GB, a GitHub odrzuca pliki > 100 MB) ---
-# Źródło: LogHub, Zenodo record 8196385 (HDFS_v1.zip, BGL.zip) — patrz src/prepare.py
+# Źródło: LogHub, Zenodo record 8196385 (HDFS_v1.zip, BGL.zip) — patrz src/preparation/parse_hdfs.py
 data/raw/
 
-# --- Dane przetworzone: odtwarzalne deterministycznie (src/prepare.py, src/split_hdfs.py) ---
+# --- Dane przetworzone: odtwarzalne deterministycznie (src/preparation/parse_hdfs.py, src/preparation/split.py) ---
 data/processed/*
 # ...poza małymi plikami definiującymi ewaluację:
 !data/processed/hdfs_templates.csv
@@ -30,7 +30,8 @@ data/processed/*
 data/models/
 
 # --- Pliki tymczasowe przebiegów ---
-data/results/*.partial.csv
+*.partial.csv
+data/results/exp1/scores_pilot/
 *.build_backup
 *.log
 

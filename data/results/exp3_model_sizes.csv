@@ -1,5 +1,0 @@
-Model,File,SizeOnDisk_KB
-PCA,PCA.joblib,3.0517578125
-LogisticRegression,LogisticRegression.joblib,1.341796875
-DecisionTree,DecisionTree.joblib,15.0859375
-LinearSVC,LinearSVC.joblib,1.212890625

@@ -1,0 +1,7 @@
+Dataset,Split,Rows,Anomalies,AnomalyPct,UniqueSequences,NovelRows,NovelAnomalies,NumEventsMedianNormal,NumEventsMedianAnomaly
+hdfs,train,402542,13115,3.26,17460,0,0,19.0,20.0
+hdfs,val,86259,2607,3.02,1323,58,57,19.0,20.0
+hdfs,test,86260,1116,1.29,1121,89,12,13.0,4.0
+bgl,train,164972,14589,8.84,15213,0,0,20.0,20.0
+bgl,val,35351,2668,7.55,7661,7760,1840,20.0,20.0
+bgl,test,35352,3000,8.49,17469,23916,2524,20.0,20.0

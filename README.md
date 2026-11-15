@@ -46,10 +46,10 @@ Cytowanie: Xu i in., SOSP 2009 (HDFS); Oliner i Stearley, DSN 2007 (BGL); Zhu i 
 
 | Krok | Skrypt | Wynik |
 |---|---|---|
-| Parsowanie HDFS (~4 min) | `src/prepare.py` | `data/processed/hdfs_sequences.csv`, `hdfs_templates.csv` |
-| Podział HDFS | `src/split_hdfs.py` | `hdfs_{train,val,test}.csv` |
-| Parsowanie BGL (~10 min) | `src/prepare_bgl.py` | `bgl_sequences.csv`, `bgl_templates.csv` |
-| Podział BGL | `src/split_bgl.py` | `bgl_{train,val,test}.csv` |
+| Parsowanie HDFS (~4 min) | `src/preparation/parse_hdfs.py` | `data/processed/hdfs_sequences.csv`, `hdfs_templates.csv` |
+| Podział HDFS | `src/preparation/split.py hdfs` | `hdfs_{train,val,test}.csv` |
+| Parsowanie BGL (~10 min) | `src/preparation/parse_bgl.py` | `bgl_sequences.csv`, `bgl_templates.csv` |
+| Podział BGL | `src/preparation/split.py bgl` | `bgl_{train,val,test}.csv` |
 
 ### Baseline'y
 
@@ -70,6 +70,7 @@ Cytowanie: Xu i in., SOSP 2009 (HDFS); Oliner i Stearley, DSN 2007 (BGL); Zhu i 
 | `src/llm_val_threshold.py` | dobór progu na walidacji dla zero-/few-shot |
 | `src/eval_novel_patterns.py` | ewaluacja na 89 blokach z nowym wzorcem zdarzeń |
 | `src/llm_finetune.py` | fine-tuning (`--mode lora/full`) i zero-shot na GPU (`--mode zeroshot`), modele `opt-125m/350m/1.3b` |
+| `src/bert_finetune.py` | fine-tuning BERT (`--mode full/lora`, domyślnie `bert-base-uncased`) — porównanie enkoder vs dekoder; HDFS i BGL (`--dataset`) |
 
 Fine-tuning i większe modele uruchamia się na Colabie: `colab/pack_for_colab.sh` tworzy paczkę,
 `colab/finetune_colab.ipynb` zawiera wszystkie przebiegi (instrukcja w pierwszej komórce).
@@ -78,7 +79,7 @@ Fine-tuning i większe modele uruchamia się na Colabie: `colab/pack_for_colab.s
 
 | Skrypt | Opis |
 |---|---|
-| `src/results_table.py` | zbiorcza tabela HDFS z 95% przedziałami ufności (bootstrap) i różnicami sparowanymi |
+| `src/results_table.py` | zbiorcza tabela z 95% przedziałami ufności (bootstrap) i różnicami sparowanymi; `--dataset hdfs` lub `bgl` |
 | `src/exp3_scalability.py` | Eksperyment 3: przepustowość 1K–1M linii, krzywe uczenia, zasoby (uruchamiać na bezczynnym komputerze) |
 
 Wszystkie wyniki trafiają do `data/results/` (pliki `*_metrics.csv` i `*_predictions.csv`).

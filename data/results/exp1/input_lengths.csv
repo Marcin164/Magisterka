@@ -1,0 +1,7 @@
+Dataset,Input,UniqueSequences,Median,P95,Max,UniqueOver512,TestRowsOver512,TestAnomaliesOver512,TestRowsMedian
+hdfs,opt_prompt_p1,1862,434.0,673.0,1024,0.1939,0.0007,0.0484,326.0
+hdfs,opt_events,1862,383.0,622.0,4967,0.1869,0.0006,0.0412,275.0
+hdfs,bert_events,1862,378.0,612.0,4546,0.1864,0.0006,0.0412,270.0
+bgl,opt_prompt_p1,24963,851.0,874.0,1024,0.6909,0.6138,0.8027,694.0
+bgl,opt_events,24963,798.0,821.0,3121,0.6561,0.595,0.7537,641.0
+bgl,bert_events,24963,952.0,990.0,3522,0.689,0.6117,0.801,662.0
