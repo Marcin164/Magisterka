@@ -61,16 +61,18 @@ def cost_vs_size():
     df = pd.read_csv("data/results/exp1/cost.csv")
     df = df[df["Model"].str.startswith("opt")].copy()
     df["Params"] = df["Model"].map(PARAMETERS)
+    df["Device"] = df["Device"].replace({"cuda": "A100", "Tesla T4": "T4"})
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.8))
     for dataset, color, marker in [("hdfs", "#2a78d6", "o"), ("bgl", "#eb6834", "s")]:
-        rows = df[df["Dataset"] == dataset].sort_values("Params")
-        axes[0].plot(rows["Params"], rows["MsPerSequence"] / 1000, color=color, marker=marker, markersize=6, linewidth=2, label=f"{dataset.upper()} (śr. {rows['MeanTokens'].iloc[0]:.0f} tokenów)")
-    rows = df[df["Dataset"] == "hdfs"].sort_values("Params")
+        for device, style in [("A100", "-"), ("T4", "--")]:
+            rows = df[(df["Dataset"] == dataset) & (df["Device"] == device)].sort_values("Params")
+            axes[0].plot(rows["Params"], rows["MsPerSequence"] / 1000, color=color, marker=marker, markersize=6, linewidth=2, linestyle=style, label=f"{dataset.upper()}, {device} (śr. {rows['MeanTokens'].iloc[0]:.0f} tokenów)")
+    rows = df[(df["Dataset"] == "hdfs") & (df["Device"] == "A100")].sort_values("Params")
     axes[1].plot(rows["Params"], rows["PeakGB"], color="#2a78d6", marker="o", markersize=6, linewidth=2)
     axes[0].set_ylabel("Sekundy na sekwencję")
     axes[0].set_yscale("log")
     axes[0].legend(fontsize=8)
-    axes[0].set_title(f"Czas wnioskowania ({df['Device'].iloc[0].upper()})")
+    axes[0].set_title("Czas wnioskowania zero-shot (batch 1)")
     axes[1].set_ylabel("Szczytowa pamięć [GB]")
     axes[1].set_title("Szczytowa pamięć")
     for ax in axes:

@@ -65,6 +65,6 @@ def score_batch(model, batch_ids, normal_ids, anomaly_ids, pad_id):
 @torch.no_grad()
 def score_classifier_batch(model, batch_ids, pad_id):
     input_ids, attention = pad_batch(batch_ids, pad_id)
-    with torch.autocast(device_type=DEVICE, dtype=torch.float16, enabled=USE_AMP):
+    with torch.autocast(device_type=DEVICE, dtype=torch.float16, enabled=USE_AMP, cache_enabled=False):
         logits = model(input_ids=input_ids, attention_mask=attention).logits.float()
     return (logits[:, 1] - logits[:, 0]).tolist()

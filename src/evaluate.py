@@ -14,7 +14,7 @@ MODELS = OPT_ORDER + ["bert-base"]
 SIZE_PAIRS = list(zip(OPT_ORDER, OPT_ORDER[1:])) + [("opt-125m", "opt-2.7b"), ("bert-base", "opt-125m")]
 STRATEGY_PAIRS = [("p1", "fewshot"), ("fewshot", "lora"), ("lora", "full"), ("lora", "ia3")]
 EXP2_STRATEGIES = ["p1", "fewshot", "lora", "full", "ia3"]
-BASELINES = ["baseline-tfidf-lr", "baseline-lr"]
+BASELINES = ["baseline-tfidf-lr", "baseline-tfidf-lr-unique", "baseline-lr"]
 
 
 def count_vector(sequence):
@@ -155,7 +155,7 @@ if __name__ == "__main__":
         runs = load_runs(dataset, val, test, ["exp1", "exp2"])
         runs = {run: seeds for run, seeds in runs.items() if "_" not in run or run.split("_", 1)[1] in EXP2_STRATEGIES}
         pairs = [(f"{model}_{a}", f"{model}_{b}") for model in MODELS for a, b in STRATEGY_PAIRS]
-        pairs += [(baseline, f"{model}_lora") for model in MODELS for baseline in BASELINES]
+        pairs += [(baseline, f"{model}_{method}") for model in MODELS for baseline in BASELINES for method in ["lora", "full"]]
     print("przebiegi:", {run: len(seeds) for run, seeds in runs.items()})
 
     all_rows, all_pairs = [], []

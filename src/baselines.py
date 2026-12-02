@@ -21,6 +21,7 @@ Path("data/results/exp2/scores").mkdir(parents=True, exist_ok=True)
 train = pd.read_csv(f"data/processed/{dataset}_train.csv", usecols=["EventSequence", "Label"], dtype={"EventSequence": str})
 val = pd.read_csv(f"data/processed/{dataset}_val.csv", usecols=["EventSequence"], dtype=str)
 test = pd.read_csv(f"data/processed/{dataset}_test.csv", usecols=["EventSequence"], dtype=str)
+unique_train = (train.groupby("EventSequence")["Label"].mean() > 0.5).astype(int).reset_index()
 sequences = pd.concat([val, test])["EventSequence"].drop_duplicates()
 templates = load_templates(dataset)
 
@@ -43,6 +44,7 @@ models = {
     "dt": make_pipeline(event_counts(), DecisionTreeClassifier(class_weight="balanced", random_state=0)),
     "svm": make_pipeline(event_counts(), LinearSVC(class_weight="balanced", max_iter=10000)),
     "tfidf-lr": make_pipeline(TfidfVectorizer(), LogisticRegression(class_weight="balanced", max_iter=5000)),
+    "tfidf-lr-unique": make_pipeline(TfidfVectorizer(), LogisticRegression(class_weight="balanced", max_iter=5000)),
 }
 
 
@@ -58,20 +60,22 @@ def score(name, model, x):
 
 cost = []
 for name, model in models.items():
-    x_train = train["EventSequence"].map(to_words) if name == "tfidf-lr" else train["EventSequence"]
-    x_eval = sequences.map(to_words) if name == "tfidf-lr" else sequences
+    data = unique_train if name == "tfidf-lr-unique" else train
+    x_train = data["EventSequence"].map(to_words) if name.startswith("tfidf") else data["EventSequence"]
+    x_eval = sequences.map(to_words) if name.startswith("tfidf") else sequences
     start = time.time()
-    model.fit(x_train, train["Label"])
+    model.fit(x_train, data["Label"])
     train_seconds = time.time() - start
     start = time.time()
     scores = score(name, model, x_eval)
     eval_seconds = time.time() - start
     pd.DataFrame({"EventSequence": sequences.values, "Score": scores}).to_csv(f"data/results/exp2/scores/{dataset}_baseline-{name}.csv", index=False)
     cost.append({
-        "Dataset": dataset, "Method": f"baseline-{name}", "Device": "cpu", "TrainRows": len(train),
+        "Dataset": dataset, "Method": f"baseline-{name}", "Device": "cpu", "TrainRows": len(data),
         "TrainSeconds": train_seconds, "MsPerSequence": 1000 * eval_seconds / len(sequences), "SizeKB": len(pickle.dumps(model)) / 1000,
     })
     print(cost[-1], flush=True)
 
 path = "data/results/exp2/baseline_cost.csv"
-pd.DataFrame(cost).to_csv(path, mode="a", header=not os.path.exists(path), index=False)
+old = pd.read_csv(path).query("Dataset != @dataset") if os.path.exists(path) else None
+pd.concat([old, pd.DataFrame(cost)]).to_csv(path, index=False)

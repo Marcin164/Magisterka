@@ -10,29 +10,22 @@ __pycache__/
 .vscode/
 .idea/
 
-# --- Sekrety (np. token Hugging Face do modeli Gemma) ---
+# --- Sekrety ---
 .env
 *.token
 
 # --- Surowe dane (duże; HDFS.log ma 1.5 GB, a GitHub odrzuca pliki > 100 MB) ---
-# Źródło: LogHub, Zenodo record 8196385 (HDFS_v1.zip, BGL.zip) — patrz src/preparation/parse_hdfs.py
+# Źródło: LogHub, Zenodo record 8196385 (HDFS_v1.zip, BGL.zip)
 data/raw/
 
 # --- Dane przetworzone: odtwarzalne deterministycznie (src/preparation/parse_hdfs.py, src/preparation/split.py) ---
 data/processed/*
 # ...poza małymi plikami definiującymi ewaluację:
 !data/processed/hdfs_templates.csv
-!data/processed/hdfs_test_novel_patterns.csv
 !data/processed/bgl_templates.csv
-!data/processed/bgl_eval_*.csv
-
-# --- Wagi modeli (adaptery LoRA / pełne state_dict do 1.3 GB) ---
-data/models/
 
 # --- Pliki tymczasowe przebiegów ---
 *.partial.csv
-data/results/exp1/scores_pilot/
-*.build_backup
 *.log
 
 # --- Artefakty generowane skryptami ---
