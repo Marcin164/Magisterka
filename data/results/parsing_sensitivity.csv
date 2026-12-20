@@ -1,0 +1,5 @@
+SimTh,Templates,TemplatesInTrain,TestWindowsUnseenPct,TestAnomaliesUnseenPct,PR_AUC_lr,PR_AUC_dt,PR_AUC_svm,Minutes
+0.3,1103,398,64.89,82.47,0.3154,0.2744,0.314,1.5
+0.4,1123,411,64.9,82.47,0.3157,0.2728,0.3143,1.8
+0.5,1127,414,64.9,82.47,0.3172,0.2741,0.3143,1.7
+0.6,2090,603,79.53,84.07,0.2974,0.2734,0.2959,2.1

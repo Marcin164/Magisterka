@@ -1,4 +1,3 @@
-# %%
 from pathlib import Path
 
 import pandas as pd
@@ -32,7 +31,6 @@ with open("data/raw/BGL.log", encoding="utf-8", errors="ignore") as f:
         timestamps.append(int(parts[1]))
         events.append(miner.add_log_message(parts[9])["cluster_id"])
 
-# %%
 windows = []
 for window_id, start in enumerate(range(0, len(events), WINDOW_SIZE)):
     end = start + WINDOW_SIZE

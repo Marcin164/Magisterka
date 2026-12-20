@@ -14,7 +14,7 @@ MODELS = OPT_ORDER + ["bert-base"]
 SIZE_PAIRS = list(zip(OPT_ORDER, OPT_ORDER[1:])) + [("opt-125m", "opt-2.7b"), ("bert-base", "opt-125m")]
 STRATEGY_PAIRS = [("p1", "fewshot"), ("fewshot", "lora"), ("lora", "full"), ("lora", "ia3")]
 EXP2_STRATEGIES = ["p1", "fewshot", "lora", "full", "ia3"]
-BASELINES = ["baseline-tfidf-lr", "baseline-tfidf-lr-unique", "baseline-lr"]
+BASELINES = ["baseline-tfidf-lr", "baseline-tfidf-lr-unique", "baseline-lr", "baseline-rf", "baseline-keyword"]
 
 
 def count_vector(sequence):
